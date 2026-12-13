@@ -1,0 +1,70 @@
+# LongTail Scout
+
+**Every new & trending Solana pool, graded A–F by a deterministic scorecard.**
+
+Built for the **Long Tail hackathon** (CoinGecko API × Superteam) — Analytics track.
+Submissions close **Dec 15, 2026, 23:59 UTC** on Superteam Earn.
+
+## What it does
+
+Solana's long tail launches thousands of pools a week; most are untradeable
+within hours. LongTail Scout pulls the newest and trending pools from the
+CoinGecko onchain API and grades each one on the things that decide whether
+an exit even exists:
+
+| Factor | Max | What it measures |
+|---|---|---|
+| Liquidity | 25 | Reserve in USD — can you get out? |
+| Volume health | 15 | 24h volume vs market cap |
+| Trader breadth | 15 | Unique traders in 24h |
+| Buy/sell balance | 15 | Buyers vs sellers — two-sided or one-way flow? |
+| Pool age | 15 | Survival past the launch danger window |
+| Momentum sanity | 10 | Orderly move vs blow-off / collapse |
+
+**Hard gates cap the grade** no matter how well the rest scores:
+liquidity under $5K → F cap; under $25K → D cap; pool under 1 hour old → C cap;
++1000% in 24h → C cap; sellers 3-to-1 into a falling price → D cap.
+
+Grades: A ≥ 80 · B 65–79 · C 50–64 · D 35–49 · F < 35.
+Every grade ships with plain-language reasons (top strengths + top risks).
+
+## Run it
+
+```bash
+python3 fetch_score.py   # pulls pools, scores them, writes data.json
+# then serve the folder statically, e.g.:
+python3 -m http.server 8000   # open http://localhost:8000
+```
+
+No dependencies beyond Python 3 stdlib.
+
+## Data & API key
+
+Development uses the keyless CoinGecko onchain (GeckoTerminal) API.
+Hackathon builders receive the CoinGecko **Analyst plan free until
+Dec 31, 2026** — set it and the fetcher sends it automatically:
+
+```bash
+export COINGECKO_API_KEY=...   # never commit this
+python3 fetch_score.py
+```
+
+## Files
+
+- `fetch_score.py` — data pull + deterministic scoring engine
+- `index.html` — the dashboard (filters, search, sort, expandable scorecards)
+- `data.json` — generated snapshot (regenerated on every fetch)
+
+## Roadmap to submission
+
+- [x] Scoring engine + live data pull (Dec 2)
+- [x] Dashboard v1 (Dec 2)
+- [ ] Analyst-plan key wired in (after hackathon registration)
+- [ ] Public GitHub repo
+- [ ] Public hosting (S3 static site)
+- [ ] Scheduled refresh (hourly)
+- [ ] Demo video (≤ 3 min)
+- [ ] Superteam Earn submission (by Dec 15, 23:59 UTC)
+
+*Grades are a risk screen, not financial advice. Most new pools go to zero —
+the F pile is the point.*

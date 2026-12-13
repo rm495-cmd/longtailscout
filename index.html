@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Scout — Solana Token Grades</title>
+<style>
+  :root{
+    --bg:#0b0e14; --panel:#12161f; --panel2:#171c28; --line:#232a3a;
+    --text:#e8ecf3; --muted:#8b94a7; --accent:#14f195;
+    --a:#14f195; --b:#7ddb6a; --c:#f5c542; --d:#f08c3a; --f:#ef4b5b;
+  }
+  *{box-sizing:border-box}
+  html[data-theme="light"]{--bg:#f5f6f8;--panel:#ffffff;--panel2:#eef0f4;--line:#d9dde6;--text:#14181f;--muted:#5b6373}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:1060px;margin:0 auto;padding:20px 14px 60px}
+  header.top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+  h1{font-size:26px;margin:0;letter-spacing:.2px}
+  h1 .tail{color:var(--accent)}
+  .sub{color:var(--muted);font-size:13px;margin:2px 0 14px}
+  .dist{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 16px}
+  .chip{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+  .chip.on{border-color:var(--accent);color:var(--accent)}
+  .chip b{font-weight:700}
+  .controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .controls input[type=search]{flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 12px;font-size:14px}
+  .controls select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+  .cardhead{display:flex;gap:12px;align-items:flex-start}
+  .badge{flex:0 0 auto;width:52px;height:52px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0b0e14}
+  .badge .g{font-size:24px;font-weight:800;line-height:1}
+  .badge .s{font-size:11px;font-weight:700;opacity:.75}
+  .gA{background:var(--a)} .gB{background:var(--b)} .gC{background:var(--c)} .gD{background:var(--d)} .gF{background:var(--f)}
+  .tname{font-weight:700;font-size:16px;word-break:break-word}
+  .tmeta{color:var(--muted);font-size:12px}
+  .price{margin-left:auto;text-align:right}
+  .price .p{font-weight:700}
+  .chg.up{color:var(--a)} .chg.down{color:var(--f)}
+  .stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:12px 0 8px}
+  .stat{background:var(--panel2);border-radius:8px;padding:6px 8px}
+  .stat .k{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.4px}
+  .stat .v{font-weight:600;font-size:13px}
+  .flowbar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:8px 0 4px;background:var(--panel2)}
+  .flowbar .buy{background:var(--a)} .flowbar .sell{background:var(--f)}
+  .flowlbl{color:var(--muted);font-size:12px;display:flex;justify-content:space-between}
+  .scorebar{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden;margin:10px 0}
+  .scorebar div{height:100%;background:var(--accent)}
+  .reasons{font-size:13px;margin:8px 0 0;padding:0;list-style:none}
+  .reasons li{margin:4px 0;padding-left:16px;position:relative}
+  .reasons li::before{position:absolute;left:0;top:0}
+  .reasons li.pro::before{content:"+";color:var(--a);font-weight:800}
+  .reasons li.risk::before{content:"!";color:var(--f);font-weight:800}
+  .factors{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+  .factors.open{display:block}
+  .frow{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;padding:3px 0;color:var(--muted)}
+  .frow b{color:var(--text);white-space:nowrap}
+  .links{display:flex;gap:10px;margin-top:10px;font-size:13px}
+  a{color:var(--accent);text-decoration:none}
+  button.linklike{background:none;border:none;color:var(--accent);cursor:pointer;font-size:13px;padding:0}
+  .src{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--muted)}
+  footer{margin-top:26px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px}
+  .empty{color:var(--muted);text-align:center;padding:30px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>LongTail <span class="tail">Scout</span></h1>
+    <div class="tmeta" id="stamp">loading…</div>
+  </header>
+  <p class="sub">Every new &amp; trending Solana pool, graded A–F by a deterministic scorecard — liquidity, volume health, trader breadth, buy/sell balance, pool age, and momentum sanity. Hard gates cap grades when an exit is theoretical. Grades are a risk screen, not financial advice.</p>
+
+  <div class="dist" id="dist"></div>
+
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search token or pool…">
+    <select id="srcSel">
+      <option value="all">New + Trending</option>
+      <option value="new">New pools only</option>
+      <option value="trending">Trending only</option>
+    </select>
+    <select id="sortSel">
+      <option value="score">Sort: Score</option>
+      <option value="volume">Sort: 24h volume</option>
+      <option value="liquidity">Sort: Liquidity</option>
+      <option value="newest">Sort: Newest</option>
+      <option value="mcap">Sort: Market cap</option>
+    </select>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">No pools match those filters.</div>
+
+  <footer>
+    <p><b>How the grade works.</b> Six factors add to 100: Liquidity 25, Volume health 15, Trader breadth 15, Buy/sell balance 15, Pool age 15, Momentum sanity 10. Gates: liquidity under $5K caps at F; under $25K caps at D; under 1 hour old or +1000% in 24h caps at C; sellers 3-to-1 into a falling price caps at D. A ≥ 80 · B 65–79 · C 50–64 · D 35–49 · F &lt; 35.</p>
+    <p>Data: CoinGecko onchain API (GeckoTerminal). Built for the Long Tail hackathon (CoinGecko API × Superteam). Not financial advice — most new pools go to zero; the F pile is the point.</p>
+  </footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let DATA = null, gradeFilter = "ALL";
+
+const fmt$ = v => v == null ? "—" : (v >= 1e9 ? "$"+(v/1e9).toFixed(2)+"B" : v >= 1e6 ? "$"+(v/1e6).toFixed(2)+"M" : v >= 1e3 ? "$"+(v/1e3).toFixed(1)+"K" : "$"+v.toFixed(0));
+const fmtPrice = v => v == null ? "—" : (v >= 1 ? "$"+v.toFixed(4) : v >= 0.01 ? "$"+v.toFixed(5) : "$"+v.toExponential(2));
+const fmtAge = h => h == null ? "age n/a" : h < 1 ? Math.round(h*60)+"m old" : h < 48 ? h.toFixed(1)+"h old" : (h/24).toFixed(1)+"d old";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function renderDist(){
+  const d = DATA.grade_distribution, total = DATA.pool_count;
+  const chips = [["ALL", total], ["A", d.A], ["B", d.B], ["C", d.C], ["D", d.D], ["F", d.F]];
+  $("#dist").innerHTML = chips.map(([g,n]) =>
+    `<button class="chip ${gradeFilter===g?"on":""}" data-g="${g}"><b>${g}</b> · ${n}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(c => c.onclick = () => { gradeFilter = c.dataset.g; render(); });
+}
+
+function filtered(){
+  const q = $("#q").value.trim().toLowerCase();
+  const src = $("#srcSel").value, sort = $("#sortSel").value;
+  let rows = DATA.pools.filter(p =>
+    (gradeFilter === "ALL" || p.grade === gradeFilter) &&
+    (src === "all" || p.sources.includes(src)) &&
+    (!q || p.name.toLowerCase().includes(q) || (p.token_address||"").toLowerCase().includes(q))
+  );
+  const key = {score: p => -p.score, volume: p => -p.volume_h24, liquidity: p => -p.reserve_usd,
+               newest: p => (p.age_hours ?? 1e12), mcap: p => -(p.mcap_usd || 0)}[sort];
+  return rows.sort((a,b) => key(a) - key(b));
+}
+
+function card(p){
+  const tot = p.buyers_h24 + p.sellers_h24;
+  const buyPct = tot > 0 ? Math.round(100 * p.buyers_h24 / tot) : 50;
+  const chgCls = p.change_h24 >= 0 ? "up" : "down";
+  const srcTags = p.sources.map(s => `<span class="src">${s}</span>`).join(" ");
+  const reasons = [
+    ...p.pros.map(t => `<li class="pro">${esc(t)}</li>`),
+    ...p.risks.map(t => `<li class="risk">${esc(t)}</li>`)
+  ].join("");
+  const factors = p.factors.map(f =>
+    `<div class="frow"><span>${esc(f.label)} — ${esc(f.note)}</span><b>${f.points}/${f.max}</b></div>`).join("");
+  return `<div class="card">
+    <div class="cardhead">
+      <div class="badge g${p.grade}"><span class="g">${p.grade}</span><span class="s">${p.score}/100</span></div>
+      <div>
+        <div class="tname">${esc(p.symbol)}</div>
+        <div class="tmeta">${esc(p.dex || "solana")} · ${fmtAge(p.age_hours)} ${srcTags}</div>
+      </div>
+      <div class="price">
+        <div class="p">${fmtPrice(p.price_usd)}</div>
+        <div class="chg ${chgCls}">${p.change_h24 >= 0 ? "+" : ""}${p.change_h24.toFixed(1)}% 24h</div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="k">Liquidity</div><div class="v">${fmt$(p.reserve_usd)}</div></div>
+      <div class="stat"><div class="k">Volume 24h</div><div class="v">${fmt$(p.volume_h24)}</div></div>
+      <div class="stat"><div class="k">Mkt cap</div><div class="v">${fmt$(p.mcap_usd)}</div></div>
+      <div class="stat"><div class="k">Traders 24h</div><div class="v">${p.unique_traders_h24.toLocaleString()}</div></div>
+      <div class="stat"><div class="k">Buys</div><div class="v">${p.buys_h24.toLocaleString()}</div></div>
+      <div class="stat"><div class="k">Sells</div><div class="v">${p.sells_h24.toLocaleString()}</div></div>
+    </div>
+    <div class="flowbar"><div class="buy" style="width:${buyPct}%"></div><div class="sell" style="width:${100-buyPct}%"></div></div>
+    <div class="flowlbl"><span>${buyPct}% buyers</span><span>${100-buyPct}% sellers</span></div>
+    <div class="scorebar"><div style="width:${p.score}%"></div></div>
+    <ul class="reasons">${reasons}</ul>
+    <div class="factors" id="fx-${p.pool_address}">${factors}</div>
+    <div class="links">
+      <button class="linklike" onclick="document.getElementById('fx-${p.pool_address}').classList.toggle('open')">Scorecard</button>
+      <a href="${p.geckoterminal_url}" target="_blank" rel="noopener">Chart ↗</a>
+      <a href="https://solscan.io/token/${esc(p.token_address)}" target="_blank" rel="noopener">Token ↗</a>
+    </div>
+  </div>`;
+}
+
+function render(){
+  renderDist();
+  const rows = filtered();
+  $("#grid").innerHTML = rows.map(card).join("");
+  $("#empty").style.display = rows.length ? "none" : "block";
+}
+
+fetch("data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  const t = new Date(d.generated_at);
+  $("#stamp").textContent = `${d.pool_count} pools · updated ${t.toLocaleString()} · ${d.data_source}`;
+  render();
+}).catch(() => { $("#stamp").textContent = "Could not load data.json — run fetch_score.py first."; });
+
+$("#q").addEventListener("input", render);
+$("#srcSel").addEventListener("change", render);
+$("#sortSel").addEventListener("change", render);
+</script>
+</body>
+</html>

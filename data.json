@@ -1,0 +1,6116 @@
+{
+ "generated_at": "2026-12-12T18:32:10.545523+00:00",
+ "network": "solana",
+ "pool_count": 72,
+ "grade_distribution": {
+  "A": 4,
+  "B": 22,
+  "C": 8,
+  "D": 6,
+  "F": 32
+ },
+ "data_source": "CoinGecko onchain API (GeckoTerminal), keyless tier",
+ "pools": [
+  {
+   "pool_address": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
+   "name": "OPENAI / USDC",
+   "symbol": "OPENAI",
+   "token_address": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+   "dex": "raydium-clmm",
+   "price_usd": 1536.6092015621045,
+   "change_h24": 10.171,
+   "change_h1": -0.207,
+   "reserve_usd": 374211.5578,
+   "volume_h24": 1948296.69961944,
+   "mcap_usd": 2128701.24851943,
+   "fdv_usd": 2128700.50331534,
+   "unique_traders_h24": 8017,
+   "buys_h24": 22599,
+   "sells_h24": 18163,
+   "buyers_h24": 6823,
+   "sellers_h24": 5907,
+   "age_hours": 865.57,
+   "created_at": "2026-11-06T16:58:01Z",
+   "score": 86,
+   "raw_score": 86,
+   "grade": "A",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 19,
+     "max": 25,
+     "note": "Deep pool \u2014 $374,212 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.92 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "8,017 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 6,823 buyers vs 5,907 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 36 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+10%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "8,017 unique traders in 24h \u2014 broad participation",
+    "Balanced flow \u2014 6,823 buyers vs 5,907 sellers"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "name": "Punch / SOL",
+   "symbol": "Punch",
+   "token_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "dex": "pumpswap",
+   "price_usd": 0.002544294444823024,
+   "change_h24": -30.839,
+   "change_h1": -4.133,
+   "reserve_usd": 348608.5385,
+   "volume_h24": 3123095.47994072,
+   "mcap_usd": 2563307.89625732,
+   "fdv_usd": 2563307.89625732,
+   "unique_traders_h24": 7704,
+   "buys_h24": 19424,
+   "sells_h24": 14880,
+   "buyers_h24": 5077,
+   "sellers_h24": 5314,
+   "age_hours": 7449.52,
+   "created_at": "2026-02-05T09:01:05Z",
+   "score": 84,
+   "raw_score": 84,
+   "grade": "A",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 19,
+     "max": 25,
+     "note": "Deep pool \u2014 $348,609 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 1.2x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "7,704 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 5,077 buyers vs 5,314 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 310 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -31% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Volume is 1.2x market cap in 24h \u2014 heavily traded",
+    "7,704 unique traders in 24h \u2014 broad participation"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+   "name": "SPCX / USDC",
+   "symbol": "SPCX",
+   "token_address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "dex": "raydium-clmm",
+   "price_usd": 144.84359506066346,
+   "change_h24": 2.653,
+   "change_h1": 0.321,
+   "reserve_usd": 2560159.006,
+   "volume_h24": 1998662.76184901,
+   "mcap_usd": 15247930.0177271,
+   "fdv_usd": 15318322.5288255,
+   "unique_traders_h24": 4523,
+   "buys_h24": 10874,
+   "sells_h24": 11187,
+   "buyers_h24": 3791,
+   "sellers_h24": 4333,
+   "age_hours": 4394.58,
+   "created_at": "2026-06-12T15:57:12Z",
+   "score": 83,
+   "raw_score": 83,
+   "grade": "A",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 25,
+     "max": 25,
+     "note": "Deep pool \u2014 $2,560,159 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.13 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "4,523 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 3,791 buyers vs 4,333 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 183 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+3%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Deep pool \u2014 $2,560,159 in reserve",
+    "Balanced flow \u2014 3,791 buyers vs 4,333 sellers"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+   "name": "ZEC / SOL",
+   "symbol": "ZEC",
+   "token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "dex": "orca",
+   "price_usd": 725.1322501614878,
+   "change_h24": 2.552,
+   "change_h1": -0.329,
+   "reserve_usd": 2799427.3899,
+   "volume_h24": 3769224.34353159,
+   "mcap_usd": 76435378.0713063,
+   "fdv_usd": 76428851.395238,
+   "unique_traders_h24": 1159,
+   "buys_h24": 4769,
+   "sells_h24": 4902,
+   "buyers_h24": 739,
+   "sellers_h24": 826,
+   "age_hours": 5223.94,
+   "created_at": "2026-05-09T02:35:31Z",
+   "score": 80,
+   "raw_score": 80,
+   "grade": "A",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 25,
+     "max": 25,
+     "note": "Deep pool \u2014 $2,799,427 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.05 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,159 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 739 buyers vs 826 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 218 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+3%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Deep pool \u2014 $2,799,427 in reserve",
+    "Balanced flow \u2014 739 buyers vs 826 sellers"
+   ],
+   "risks": [
+    "Volume/mcap 0.05 \u2014 quiet"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "name": "CLAUDIA / SOL",
+   "symbol": "CLAUDIA",
+   "token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "dex": "pumpswap",
+   "price_usd": 0.012256622000481719,
+   "change_h24": 11.37,
+   "change_h1": -2.662,
+   "reserve_usd": 506519.0767,
+   "volume_h24": 573902.29555997,
+   "mcap_usd": 11597349.4064296,
+   "fdv_usd": 11597349.4064248,
+   "unique_traders_h24": 1554,
+   "buys_h24": 2649,
+   "sells_h24": 2875,
+   "buyers_h24": 918,
+   "sellers_h24": 1022,
+   "age_hours": 1600.79,
+   "created_at": "2026-10-07T01:44:30Z",
+   "score": 77,
+   "raw_score": 77,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 22,
+     "max": 25,
+     "note": "Deep pool \u2014 $506,519 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.05 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,554 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 918 buyers vs 1,022 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 67 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+11%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 918 buyers vs 1,022 sellers",
+    "Pool is 67 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Volume/mcap 0.05 \u2014 quiet"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+   "name": "PENGUIN / SOL",
+   "symbol": "PENGUIN",
+   "token_address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+   "dex": "pumpswap",
+   "price_usd": 0.0008304054142998273,
+   "change_h24": 26.428,
+   "change_h1": -9.145,
+   "reserve_usd": 157431.3237,
+   "volume_h24": 395320.883504946,
+   "mcap_usd": 839147.149205997,
+   "fdv_usd": 839147.121570552,
+   "unique_traders_h24": 1427,
+   "buys_h24": 2715,
+   "sells_h24": 2446,
+   "buyers_h24": 1062,
+   "sellers_h24": 1038,
+   "age_hours": 7919.05,
+   "created_at": "2026-01-16T19:29:12Z",
+   "score": 76,
+   "raw_score": 76,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $157,431 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.47 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,427 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 1,062 buyers vs 1,038 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 330 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+26%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 1,062 buyers vs 1,038 sellers",
+    "Pool is 330 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+   "name": "CATE / SOL",
+   "symbol": "CATE",
+   "token_address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "dex": "pumpswap",
+   "price_usd": 0.018772976643181134,
+   "change_h24": 1.581,
+   "change_h1": -1.051,
+   "reserve_usd": 1215889.5072,
+   "volume_h24": 282562.487382323,
+   "mcap_usd": 18104217.0299233,
+   "fdv_usd": 18099753.0762953,
+   "unique_traders_h24": 714,
+   "buys_h24": 1395,
+   "sells_h24": 1122,
+   "buyers_h24": 461,
+   "sellers_h24": 429,
+   "age_hours": 3337.99,
+   "created_at": "2026-07-26T16:32:43Z",
+   "score": 76,
+   "raw_score": 76,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 25,
+     "max": 25,
+     "note": "Deep pool \u2014 $1,215,890 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.02 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "714 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 461 buyers vs 429 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 139 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+2%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Deep pool \u2014 $1,215,890 in reserve",
+    "Balanced flow \u2014 461 buyers vs 429 sellers"
+   ],
+   "risks": [
+    "Volume/mcap 0.02 \u2014 nearly dormant"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+   "name": "PONKE / SOL",
+   "symbol": "PONKE",
+   "token_address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+   "dex": "raydium",
+   "price_usd": 0.01298632000945276,
+   "change_h24": -30.474,
+   "change_h1": -1.343,
+   "reserve_usd": 842791.1224,
+   "volume_h24": 767506.671176043,
+   "mcap_usd": 7214312.89343927,
+   "fdv_usd": 7214312.89343927,
+   "unique_traders_h24": 875,
+   "buys_h24": 6164,
+   "sells_h24": 3954,
+   "buyers_h24": 608,
+   "sellers_h24": 530,
+   "age_hours": 26030.36,
+   "created_at": "2023-12-24T04:10:28Z",
+   "score": 73,
+   "raw_score": 73,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 22,
+     "max": 25,
+     "note": "Deep pool \u2014 $842,791 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.11 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "875 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 608 buyers vs 530 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 1085 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -30% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 608 buyers vs 530 sellers",
+    "Pool is 1085 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "name": "TRUMP / USDC",
+   "symbol": "TRUMP",
+   "token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "dex": "meteora",
+   "price_usd": 0.736812414675928,
+   "change_h24": -3.027,
+   "change_h1": -0.366,
+   "reserve_usd": 3109733.5861,
+   "volume_h24": 507299.882295613,
+   "mcap_usd": 238543317.236191,
+   "fdv_usd": 736543829.298429,
+   "unique_traders_h24": 340,
+   "buys_h24": 1011,
+   "sells_h24": 1077,
+   "buyers_h24": 188,
+   "sellers_h24": 224,
+   "age_hours": 16643.64,
+   "created_at": "2025-01-18T06:53:58Z",
+   "score": 73,
+   "raw_score": 73,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 25,
+     "max": 25,
+     "note": "Deep pool \u2014 $3,109,734 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 7,
+     "max": 15,
+     "note": "340 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 188 buyers vs 224 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 693 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-3%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Deep pool \u2014 $3,109,734 in reserve",
+    "Balanced flow \u2014 188 buyers vs 224 sellers"
+   ],
+   "risks": [
+    "Volume/mcap 0.00 \u2014 nearly dormant"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "name": "mihao / SOL",
+   "symbol": "mihao",
+   "token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "dex": "pumpswap",
+   "price_usd": 0.003447434438495954,
+   "change_h24": 22.421,
+   "change_h1": 3.441,
+   "reserve_usd": 221619.9077,
+   "volume_h24": 401446.045128242,
+   "mcap_usd": 3242949.28369045,
+   "fdv_usd": 3242948.93583058,
+   "unique_traders_h24": 1466,
+   "buys_h24": 2808,
+   "sells_h24": 2108,
+   "buyers_h24": 958,
+   "sellers_h24": 900,
+   "age_hours": 1153.82,
+   "created_at": "2026-10-25T16:43:15Z",
+   "score": 73,
+   "raw_score": 73,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $221,620 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.12 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,466 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 958 buyers vs 900 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 48 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+22%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 958 buyers vs 900 sellers",
+    "Pool is 48 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "name": "AgenC / SOL",
+   "symbol": "AgenC",
+   "token_address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "dex": "pumpswap",
+   "price_usd": 0.001453449658892597,
+   "change_h24": 14.081,
+   "change_h1": 2.521,
+   "reserve_usd": 141072.36,
+   "volume_h24": 222932.594558136,
+   "mcap_usd": 1453317.9284772,
+   "fdv_usd": 1453317.9284772,
+   "unique_traders_h24": 1225,
+   "buys_h24": 4060,
+   "sells_h24": 2183,
+   "buyers_h24": 1052,
+   "sellers_h24": 861,
+   "age_hours": 5418.45,
+   "created_at": "2026-05-01T00:05:27Z",
+   "score": 73,
+   "raw_score": 73,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $141,072 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.15 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,225 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 1,052 buyers vs 861 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 226 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+14%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 1,052 buyers vs 861 sellers",
+    "Pool is 226 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+   "name": "ANSEM / SOL",
+   "symbol": "ANSEM",
+   "token_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "dex": "pumpswap",
+   "price_usd": 0.01773912528928559,
+   "change_h24": -4.342,
+   "change_h1": 0.511,
+   "reserve_usd": 678419.7002,
+   "volume_h24": 221447.387319044,
+   "mcap_usd": 17692340.2284575,
+   "fdv_usd": 17692129.0875947,
+   "unique_traders_h24": 585,
+   "buys_h24": 1564,
+   "sells_h24": 1240,
+   "buyers_h24": 364,
+   "sellers_h24": 355,
+   "age_hours": 4293.44,
+   "created_at": "2026-06-16T21:05:48Z",
+   "score": 73,
+   "raw_score": 73,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 22,
+     "max": 25,
+     "note": "Deep pool \u2014 $678,420 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.01 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "585 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 364 buyers vs 355 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 179 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-4%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 364 buyers vs 355 sellers",
+    "Pool is 179 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Volume/mcap 0.01 \u2014 nearly dormant"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "name": "JOB / SOL",
+   "symbol": "JOB",
+   "token_address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "dex": "pumpswap",
+   "price_usd": 0.0020623034258949124,
+   "change_h24": -28.058,
+   "change_h1": 4.941,
+   "reserve_usd": 162928.1726,
+   "volume_h24": 1071870.02465763,
+   "mcap_usd": 2010906.60184191,
+   "fdv_usd": 2010876.81193687,
+   "unique_traders_h24": 523,
+   "buys_h24": 10384,
+   "sells_h24": 7774,
+   "buyers_h24": 414,
+   "sellers_h24": 387,
+   "age_hours": 1103.31,
+   "created_at": "2026-10-27T19:13:28Z",
+   "score": 72,
+   "raw_score": 72,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $162,928 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.53 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "523 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 414 buyers vs 387 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 46 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -28% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 414 buyers vs 387 sellers",
+    "Pool is 46 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC",
+   "name": "DOOD / USDC",
+   "symbol": "DOOD",
+   "token_address": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV",
+   "dex": "raydium",
+   "price_usd": 0.0011609495570116697,
+   "change_h24": 10.269,
+   "change_h1": 3.219,
+   "reserve_usd": 451787.8297,
+   "volume_h24": 698464.847789384,
+   "mcap_usd": 9055406.5446,
+   "fdv_usd": 11609042.7726874,
+   "unique_traders_h24": 794,
+   "buys_h24": 3957,
+   "sells_h24": 4953,
+   "buyers_h24": 498,
+   "sellers_h24": 465,
+   "age_hours": 13973.53,
+   "created_at": "2025-05-09T13:00:11Z",
+   "score": 72,
+   "raw_score": 72,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 19,
+     "max": 25,
+     "note": "Deep pool \u2014 $451,788 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.08 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "794 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 498 buyers vs 465 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 582 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+10%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 498 buyers vs 465 sellers",
+    "Pool is 582 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Volume/mcap 0.08 \u2014 quiet"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "name": "TWO / SOL",
+   "symbol": "TWO",
+   "token_address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "dex": "pumpswap",
+   "price_usd": 0.0012010564770963809,
+   "change_h24": 77.342,
+   "change_h1": -10.73,
+   "reserve_usd": 91211.153,
+   "volume_h24": 1361464.87124017,
+   "mcap_usd": 1158594.80066337,
+   "fdv_usd": 1158594.80066335,
+   "unique_traders_h24": 4004,
+   "buys_h24": 9438,
+   "sells_h24": 9142,
+   "buyers_h24": 2594,
+   "sellers_h24": 2833,
+   "age_hours": 78.37,
+   "created_at": "2026-12-09T12:10:13Z",
+   "score": 71,
+   "raw_score": 71,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 11,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $91,211 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 1.2x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "4,004 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 2,594 buyers vs 2,833 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 11,
+     "max": 15,
+     "note": "Pool is 3 days old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+77%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Volume is 1.2x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 2,594 buyers vs 2,833 sellers"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+   "name": "LAURA / WBTC",
+   "symbol": "LAURA",
+   "token_address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+   "dex": "pumpswap",
+   "price_usd": 0.0005208330425607364,
+   "change_h24": 12.973,
+   "change_h1": -21.195,
+   "reserve_usd": 70577.8687,
+   "volume_h24": 283493.708607184,
+   "mcap_usd": 476371.533199931,
+   "fdv_usd": 476371.533199931,
+   "unique_traders_h24": 906,
+   "buys_h24": 1816,
+   "sells_h24": 1678,
+   "buyers_h24": 582,
+   "sellers_h24": 670,
+   "age_hours": 168.03,
+   "created_at": "2026-12-05T18:30:36Z",
+   "score": 71,
+   "raw_score": 71,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 11,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $70,578 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.60 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "906 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 582 buyers vs 670 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 13,
+     "max": 15,
+     "note": "Pool is 7 days old",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+13%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 582 buyers vs 670 sellers",
+    "Orderly 24h move (+13%)"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "5PGhKctym6odbHGo2tKMST2AjmJsb2uZBQrKkn4ZuFT5",
+   "name": "Jimothy / SOL",
+   "symbol": "Jimothy",
+   "token_address": "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump",
+   "dex": "pumpswap",
+   "price_usd": 0.0014148322711459885,
+   "change_h24": 6.947,
+   "change_h1": -2.91,
+   "reserve_usd": 244559.4093,
+   "volume_h24": 203822.985341784,
+   "mcap_usd": 1414669.97335353,
+   "fdv_usd": 1414669.97316734,
+   "unique_traders_h24": 625,
+   "buys_h24": 1022,
+   "sells_h24": 785,
+   "buyers_h24": 403,
+   "sellers_h24": 416,
+   "age_hours": 3584.27,
+   "created_at": "2026-07-16T10:15:45Z",
+   "score": 71,
+   "raw_score": 71,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $244,559 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.14 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "625 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 403 buyers vs 416 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 149 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+7%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 403 buyers vs 416 sellers",
+    "Pool is 149 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/5PGhKctym6odbHGo2tKMST2AjmJsb2uZBQrKkn4ZuFT5",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "4tJW2axbTxtT6nKbjB5pZwePtW84cB7E1B6tdCCLGfrC",
+   "name": "hyUSD / USDC",
+   "symbol": "hyUSD",
+   "token_address": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+   "dex": "orca",
+   "price_usd": 0.70138282445013,
+   "change_h24": -30.427,
+   "change_h1": -6.975,
+   "reserve_usd": 524463.3414,
+   "volume_h24": 873411.408211874,
+   "mcap_usd": 4464544.46295091,
+   "fdv_usd": 4464544.46295091,
+   "unique_traders_h24": 244,
+   "buys_h24": 1077,
+   "sells_h24": 763,
+   "buyers_h24": 153,
+   "sellers_h24": 169,
+   "age_hours": 9824.01,
+   "created_at": "2025-10-29T10:31:23Z",
+   "score": 70,
+   "raw_score": 70,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 22,
+     "max": 25,
+     "note": "Deep pool \u2014 $524,463 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.20 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 7,
+     "max": 15,
+     "note": "244 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 153 buyers vs 169 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 409 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -30% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 153 buyers vs 169 sellers",
+    "Pool is 409 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/4tJW2axbTxtT6nKbjB5pZwePtW84cB7E1B6tdCCLGfrC",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "7nVP4qykvMpEuhobyrzCn1TQiz7K8PMK5UXQeeBrZyh",
+   "name": "Aliens / SOL",
+   "symbol": "Aliens",
+   "token_address": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
+   "dex": "pumpswap",
+   "price_usd": 0.00012485613496158234,
+   "change_h24": 0.186,
+   "change_h1": -1.296,
+   "reserve_usd": 53025.4566,
+   "volume_h24": 83119.8385220621,
+   "mcap_usd": 124256.768910732,
+   "fdv_usd": 124256.198882549,
+   "unique_traders_h24": 414,
+   "buys_h24": 996,
+   "sells_h24": 807,
+   "buyers_h24": 342,
+   "sellers_h24": 317,
+   "age_hours": 7218.4,
+   "created_at": "2026-02-15T00:08:26Z",
+   "score": 70,
+   "raw_score": 70,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 11,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $53,025 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.67 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 7,
+     "max": 15,
+     "note": "414 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 342 buyers vs 317 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 301 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+0%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 342 buyers vs 317 sellers",
+    "Pool is 301 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/7nVP4qykvMpEuhobyrzCn1TQiz7K8PMK5UXQeeBrZyh",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+   "name": "TripleT / SOL",
+   "symbol": "TripleT",
+   "token_address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+   "dex": "pumpswap",
+   "price_usd": 0.00204911024204791,
+   "change_h24": 0.342,
+   "change_h1": 0.779,
+   "reserve_usd": 252645.4062,
+   "volume_h24": 66018.6373591026,
+   "mcap_usd": 2050393.95595503,
+   "fdv_usd": 2050393.95595502,
+   "unique_traders_h24": 377,
+   "buys_h24": 569,
+   "sells_h24": 469,
+   "buyers_h24": 215,
+   "sellers_h24": 252,
+   "age_hours": 6993.81,
+   "created_at": "2026-02-24T08:43:46Z",
+   "score": 69,
+   "raw_score": 69,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 19,
+     "max": 25,
+     "note": "Deep pool \u2014 $252,645 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.03 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 7,
+     "max": 15,
+     "note": "377 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 215 buyers vs 252 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 291 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+0%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 215 buyers vs 252 sellers",
+    "Pool is 291 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Volume/mcap 0.03 \u2014 quiet"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "name": "USELESS / SOL",
+   "symbol": "USELESS",
+   "token_address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "dex": "raydium",
+   "price_usd": 0.0789798567102917,
+   "change_h24": 7.279,
+   "change_h1": -0.769,
+   "reserve_usd": 2211450.5644,
+   "volume_h24": 358610.452438823,
+   "mcap_usd": 78993276.8695627,
+   "fdv_usd": 78925050.9295533,
+   "unique_traders_h24": 269,
+   "buys_h24": 1346,
+   "sells_h24": 1295,
+   "buyers_h24": 142,
+   "sellers_h24": 212,
+   "age_hours": 5418.48,
+   "created_at": "2026-05-01T00:03:14Z",
+   "score": 68,
+   "raw_score": 68,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 25,
+     "max": 25,
+     "note": "Deep pool \u2014 $2,211,451 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 7,
+     "max": 15,
+     "note": "269 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 10,
+     "max": 15,
+     "note": "Slightly seller-heavy \u2014 142 buyers vs 212 sellers",
+     "kind": "neutral"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 226 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+7%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Deep pool \u2014 $2,211,451 in reserve",
+    "Pool is 226 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Volume/mcap 0.00 \u2014 nearly dormant"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "name": "FIONA / SOL",
+   "symbol": "FIONA",
+   "token_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "dex": "pumpswap",
+   "price_usd": 0.00021265920807571394,
+   "change_h24": -11.435,
+   "change_h1": -2.968,
+   "reserve_usd": 51012.7154,
+   "volume_h24": 91547.2373415172,
+   "mcap_usd": 209250.373911132,
+   "fdv_usd": 209250.373911131,
+   "unique_traders_h24": 513,
+   "buys_h24": 1041,
+   "sells_h24": 1013,
+   "buyers_h24": 348,
+   "sellers_h24": 387,
+   "age_hours": 549.64,
+   "created_at": "2026-11-19T20:53:29Z",
+   "score": 68,
+   "raw_score": 68,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 11,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $51,013 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.44 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "513 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 348 buyers vs 387 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 13,
+     "max": 15,
+     "note": "Pool is 23 days old",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-11%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 348 buyers vs 387 sellers",
+    "Orderly 24h move (-11%)"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+   "name": "hacked / SOL",
+   "symbol": "hacked",
+   "token_address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+   "dex": "pumpswap",
+   "price_usd": 0.00037244359079285905,
+   "change_h24": 371.13,
+   "change_h1": 20.414,
+   "reserve_usd": 42476.1823,
+   "volume_h24": 369682.348100549,
+   "mcap_usd": 353832.213389031,
+   "fdv_usd": 353832.213389031,
+   "unique_traders_h24": 1321,
+   "buys_h24": 3968,
+   "sells_h24": 3474,
+   "buyers_h24": 1109,
+   "sellers_h24": 1005,
+   "age_hours": 412.47,
+   "created_at": "2026-11-25T14:04:01Z",
+   "score": 67,
+   "raw_score": 67,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $42,476 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 1.0x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,321 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 1,109 buyers vs 1,005 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 13,
+     "max": 15,
+     "note": "Pool is 17 days old",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 4,
+     "max": 10,
+     "note": "Up +371% in 24h \u2014 late-stage momentum risk",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 1.0x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 1,109 buyers vs 1,005 sellers"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $42,476 in reserve; exits will slip hard",
+    "Up +371% in 24h \u2014 late-stage momentum risk"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+   "name": "SI / NVDAx",
+   "symbol": "SI",
+   "token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+   "dex": "raydium",
+   "price_usd": 0.016340095831283374,
+   "change_h24": 5.276,
+   "change_h1": 2.526,
+   "reserve_usd": 476276.2457,
+   "volume_h24": 270736.782838274,
+   "mcap_usd": 16237145.4650574,
+   "fdv_usd": 16237059.5668289,
+   "unique_traders_h24": 396,
+   "buys_h24": 454,
+   "sells_h24": 754,
+   "buyers_h24": 210,
+   "sellers_h24": 221,
+   "age_hours": 1970.79,
+   "created_at": "2026-09-21T15:45:01Z",
+   "score": 67,
+   "raw_score": 67,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 19,
+     "max": 25,
+     "note": "Deep pool \u2014 $476,276 in reserve",
+     "kind": "pro"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.02 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 7,
+     "max": 15,
+     "note": "396 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 210 buyers vs 221 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 82 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+5%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 210 buyers vs 221 sellers",
+    "Pool is 82 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Volume/mcap 0.02 \u2014 nearly dormant"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+   "name": "FUNNY / SOL",
+   "symbol": "FUNNY",
+   "token_address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+   "dex": "pumpswap",
+   "price_usd": 0.00047291781105886715,
+   "change_h24": 21.967,
+   "change_h1": 10.718,
+   "reserve_usd": 43768.5897,
+   "volume_h24": 48463.9850262702,
+   "mcap_usd": 456087.015548988,
+   "fdv_usd": 456087.008767345,
+   "unique_traders_h24": 42016,
+   "buys_h24": 41606,
+   "sells_h24": 40511,
+   "buyers_h24": 41486,
+   "sellers_h24": 40275,
+   "age_hours": 267.86,
+   "created_at": "2026-12-01T14:40:19Z",
+   "score": 67,
+   "raw_score": 67,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $43,769 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.11 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "42,016 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 41,486 buyers vs 40,275 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 13,
+     "max": 15,
+     "note": "Pool is 11 days old",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+22%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "42,016 unique traders in 24h \u2014 broad participation",
+    "Balanced flow \u2014 41,486 buyers vs 40,275 sellers"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $43,769 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
+   "name": "Punch / SOL",
+   "symbol": "Punch",
+   "token_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "dex": "meteora",
+   "price_usd": 0.0025549390432590318,
+   "change_h24": -31.222,
+   "change_h1": -3.773,
+   "reserve_usd": 50778.5895,
+   "volume_h24": 1077343.44064337,
+   "mcap_usd": 2562544.38354482,
+   "fdv_usd": 2562544.38354482,
+   "unique_traders_h24": 5769,
+   "buys_h24": 10366,
+   "sells_h24": 10945,
+   "buyers_h24": 3172,
+   "sellers_h24": 3882,
+   "age_hours": 7105.22,
+   "created_at": "2026-02-19T17:18:55Z",
+   "score": 65,
+   "raw_score": 65,
+   "grade": "B",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 11,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $50,779 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.42 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "5,769 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 10,
+     "max": 15,
+     "note": "Slightly seller-heavy \u2014 3,172 buyers vs 3,882 sellers",
+     "kind": "neutral"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 296 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -31% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "5,769 unique traders in 24h \u2014 broad participation",
+    "Pool is 296 days old \u2014 survived the danger window"
+   ],
+   "risks": [],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+   "name": "BEAT / SOL",
+   "symbol": "BEAT",
+   "token_address": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "dex": "pumpswap",
+   "price_usd": 0.001571223731875431,
+   "change_h24": 6125.7,
+   "change_h1": 7.138,
+   "reserve_usd": 105834.389,
+   "volume_h24": 9008013.96355331,
+   "mcap_usd": 1480127.29169116,
+   "fdv_usd": 1480127.29169116,
+   "unique_traders_h24": 14320,
+   "buys_h24": 107466,
+   "sells_h24": 87953,
+   "buyers_h24": 12229,
+   "sellers_h24": 10384,
+   "age_hours": 13.28,
+   "created_at": "2026-12-12T05:15:17Z",
+   "score": 64,
+   "raw_score": 67,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $105,834 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 6.1x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "14,320 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 12,229 buyers vs 10,384 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 6,
+     "max": 15,
+     "note": "Pool is only 13 hours old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 1,
+     "max": 10,
+     "note": "Up +6126% in 24h \u2014 blow-off territory",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 6.1x market cap in 24h \u2014 heavily traded",
+    "14,320 unique traders in 24h \u2014 broad participation"
+   ],
+   "risks": [
+    "Up +6126% in 24h \u2014 parabolic, capped at C",
+    "Up +6126% in 24h \u2014 blow-off territory"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+   "name": "CALYPSO / ANT",
+   "symbol": "CALYPSO",
+   "token_address": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+   "dex": "pumpswap",
+   "price_usd": 0.0018816996555507319,
+   "change_h24": 4532.672,
+   "change_h1": 9.178,
+   "reserve_usd": 144828.4876,
+   "volume_h24": 8008130.84367278,
+   "mcap_usd": 1878721.21993263,
+   "fdv_usd": 1878721.21993263,
+   "unique_traders_h24": 15428,
+   "buys_h24": 64546,
+   "sells_h24": 55527,
+   "buyers_h24": 13346,
+   "sellers_h24": 11226,
+   "age_hours": 22.37,
+   "created_at": "2026-12-11T20:10:12Z",
+   "score": 64,
+   "raw_score": 67,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 15,
+     "max": 25,
+     "note": "Workable liquidity \u2014 $144,828 in reserve",
+     "kind": "neutral"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 4.3x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "15,428 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 13,346 buyers vs 11,226 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 6,
+     "max": 15,
+     "note": "Pool is only 22 hours old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 1,
+     "max": 10,
+     "note": "Up +4533% in 24h \u2014 blow-off territory",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 4.3x market cap in 24h \u2014 heavily traded",
+    "15,428 unique traders in 24h \u2014 broad participation"
+   ],
+   "risks": [
+    "Up +4533% in 24h \u2014 parabolic, capped at C",
+    "Up +4533% in 24h \u2014 blow-off territory"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "name": "QEPE / WBTC",
+   "symbol": "QEPE",
+   "token_address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "dex": "pumpswap",
+   "price_usd": 0.00020687784610724729,
+   "change_h24": -43.105,
+   "change_h1": 4.914,
+   "reserve_usd": 48090.0459,
+   "volume_h24": 375098.913151687,
+   "mcap_usd": 199853.798655884,
+   "fdv_usd": 199853.798655884,
+   "unique_traders_h24": 1664,
+   "buys_h24": 4442,
+   "sells_h24": 2710,
+   "buyers_h24": 1132,
+   "sellers_h24": 1167,
+   "age_hours": 67.19,
+   "created_at": "2026-12-09T23:20:45Z",
+   "score": 64,
+   "raw_score": 64,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $48,090 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 1.9x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,664 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 1,132 buyers vs 1,167 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 9,
+     "max": 15,
+     "note": "Pool is 2.8 days old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -43% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Volume is 1.9x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 1,132 buyers vs 1,167 sellers"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $48,090 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "6t5fJwGxmTy2gWiq6CiLw2roZc93UanvANypMYQYHKGh",
+   "name": "xSOL / USDC",
+   "symbol": "xSOL",
+   "token_address": "4sWNB8zGWHkh6UnmwiEtzNxL4XrN7uK9tosbESbJFfVs",
+   "dex": "meteora",
+   "price_usd": 0.005188558466301263,
+   "change_h24": -34.645,
+   "change_h1": -2.27,
+   "reserve_usd": 28142.0673,
+   "volume_h24": 170384.781063955,
+   "mcap_usd": 1690785.04466525,
+   "fdv_usd": 1690785.04466451,
+   "unique_traders_h24": 1068,
+   "buys_h24": 4100,
+   "sells_h24": 4779,
+   "buyers_h24": 664,
+   "sellers_h24": 693,
+   "age_hours": 10964.78,
+   "created_at": "2025-09-11T21:45:32Z",
+   "score": 61,
+   "raw_score": 61,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $28,142 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.10 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,068 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 664 buyers vs 693 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 15,
+     "max": 15,
+     "note": "Pool is 457 days old \u2014 survived the danger window",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -35% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 664 buyers vs 693 sellers",
+    "Pool is 457 days old \u2014 survived the danger window"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $28,142 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/6t5fJwGxmTy2gWiq6CiLw2roZc93UanvANypMYQYHKGh",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+   "name": "TA / SOL",
+   "symbol": "TA",
+   "token_address": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+   "dex": "pumpswap",
+   "price_usd": 0.00032183592739801523,
+   "change_h24": 1711.833,
+   "change_h1": -1.565,
+   "reserve_usd": 45072.3162,
+   "volume_h24": 5057321.86448317,
+   "mcap_usd": 306470.732267268,
+   "fdv_usd": 306470.732267268,
+   "unique_traders_h24": 13462,
+   "buys_h24": 71733,
+   "sells_h24": 52741,
+   "buyers_h24": 12110,
+   "sellers_h24": 10033,
+   "age_hours": 21.26,
+   "created_at": "2026-12-11T21:16:45Z",
+   "score": 60,
+   "raw_score": 60,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $45,072 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 16.5x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "13,462 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 12,110 buyers vs 10,033 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 6,
+     "max": 15,
+     "note": "Pool is only 21 hours old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 1,
+     "max": 10,
+     "note": "Up +1712% in 24h \u2014 blow-off territory",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 16.5x market cap in 24h \u2014 heavily traded",
+    "13,462 unique traders in 24h \u2014 broad participation"
+   ],
+   "risks": [
+    "Up +1712% in 24h \u2014 blow-off territory",
+    "Thin liquidity \u2014 only $45,072 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+   "name": "ADAM / WBTC",
+   "symbol": "ADAM",
+   "token_address": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+   "dex": "pumpswap",
+   "price_usd": 0.00022057551875753208,
+   "change_h24": 389.34,
+   "change_h1": -4.56,
+   "reserve_usd": 43148.9275,
+   "volume_h24": 1706759.1934978,
+   "mcap_usd": 216099.158113422,
+   "fdv_usd": 216099.158113422,
+   "unique_traders_h24": 4574,
+   "buys_h24": 15994,
+   "sells_h24": 13094,
+   "buyers_h24": 4031,
+   "sellers_h24": 3525,
+   "age_hours": 12.6,
+   "created_at": "2026-12-12T05:56:05Z",
+   "score": 60,
+   "raw_score": 60,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $43,149 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 7.9x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "4,574 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 4,031 buyers vs 3,525 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 6,
+     "max": 15,
+     "note": "Pool is only 13 hours old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 4,
+     "max": 10,
+     "note": "Up +389% in 24h \u2014 late-stage momentum risk",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 7.9x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 4,031 buyers vs 3,525 sellers"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $43,149 in reserve; exits will slip hard",
+    "Up +389% in 24h \u2014 late-stage momentum risk"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "GeQ8dQqMZ2q6qwN4GeL3jLVpeUt99BDCAKnX3aF6aTGE",
+   "name": "ASTRA / OPENAI",
+   "symbol": "ASTRA",
+   "token_address": "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump",
+   "dex": "pumpswap",
+   "price_usd": 8.733189844514382e-05,
+   "change_h24": -66.667,
+   "change_h1": -22.81,
+   "reserve_usd": 25649.6033,
+   "volume_h24": 827881.448086309,
+   "mcap_usd": 84070.8371997251,
+   "fdv_usd": 84070.8371997251,
+   "unique_traders_h24": 3470,
+   "buys_h24": 11976,
+   "sells_h24": 8045,
+   "buyers_h24": 2643,
+   "sellers_h24": 2671,
+   "age_hours": 14.59,
+   "created_at": "2026-12-12T03:56:59Z",
+   "score": 58,
+   "raw_score": 58,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $25,650 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 9.8x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "3,470 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 2,643 buyers vs 2,671 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 6,
+     "max": 15,
+     "note": "Pool is only 15 hours old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 2,
+     "max": 10,
+     "note": "Down -67% in 24h \u2014 heavy damage",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 9.8x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 2,643 buyers vs 2,671 sellers"
+   ],
+   "risks": [
+    "Down -67% in 24h \u2014 heavy damage",
+    "Thin liquidity \u2014 only $25,650 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/GeQ8dQqMZ2q6qwN4GeL3jLVpeUt99BDCAKnX3aF6aTGE",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+   "name": "FAUCAT / SOL",
+   "symbol": "FAUCAT",
+   "token_address": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+   "dex": "pumpswap",
+   "price_usd": 0.00015956991600959487,
+   "change_h24": 570.781,
+   "change_h1": 3.807,
+   "reserve_usd": 27990.4647,
+   "volume_h24": 1428031.76807517,
+   "mcap_usd": 160441.25823892,
+   "fdv_usd": 160441.25823892,
+   "unique_traders_h24": 4435,
+   "buys_h24": 24602,
+   "sells_h24": 20451,
+   "buyers_h24": 3975,
+   "sellers_h24": 3303,
+   "age_hours": 2.48,
+   "created_at": "2026-12-12T16:03:15Z",
+   "score": 55,
+   "raw_score": 55,
+   "grade": "C",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 8,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $27,990 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 8.9x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "4,435 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 3,975 buyers vs 3,303 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 4,
+     "max": 15,
+     "note": "Pool is only 2 hours old \u2014 most new pools die here",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 1,
+     "max": 10,
+     "note": "Up +571% in 24h \u2014 blow-off territory",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 8.9x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 3,975 buyers vs 3,303 sellers"
+   ],
+   "risks": [
+    "Up +571% in 24h \u2014 blow-off territory",
+    "Pool is only 2 hours old \u2014 most new pools die here"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "AZL3oExAXU4t1seqt2nJTdfP9CgHAU7PwUHLdkhEPK1F",
+   "name": "\u30e2\u30a8 / SOL",
+   "symbol": "\u30e2\u30a8",
+   "token_address": "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk",
+   "dex": "pumpswap",
+   "price_usd": 3.9471392561502126e-05,
+   "change_h24": 60.067,
+   "change_h1": -36.652,
+   "reserve_usd": 13061.0183,
+   "volume_h24": 968065.587748681,
+   "mcap_usd": 38884.2188837329,
+   "fdv_usd": 38884.2188837329,
+   "unique_traders_h24": 4322,
+   "buys_h24": 18678,
+   "sells_h24": 14523,
+   "buyers_h24": 3883,
+   "sellers_h24": 3527,
+   "age_hours": 4.57,
+   "created_at": "2026-12-12T13:57:45Z",
+   "score": 49,
+   "raw_score": 58,
+   "grade": "D",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $13,061 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 24.9x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "4,322 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 3,883 buyers vs 3,527 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 4,
+     "max": 15,
+     "note": "Pool is only 5 hours old \u2014 most new pools die here",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+60%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Volume is 24.9x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 3,883 buyers vs 3,527 sellers"
+   ],
+   "risks": [
+    "Liquidity under $25K ($13,061) \u2014 capped at D",
+    "Thin liquidity \u2014 only $13,061 in reserve; exits will slip hard",
+    "Pool is only 5 hours old \u2014 most new pools die here"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/AZL3oExAXU4t1seqt2nJTdfP9CgHAU7PwUHLdkhEPK1F",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "B87WjwwFcLq2s2gS6M5bytTZtpsxLQkhM4c2UBM2AXqZ",
+   "name": "Pepe / SOL",
+   "symbol": "Pepe",
+   "token_address": "7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump",
+   "dex": "pumpswap",
+   "price_usd": 3.3771180245284924e-05,
+   "change_h24": 33.77,
+   "change_h1": -9.897,
+   "reserve_usd": 11566.6957,
+   "volume_h24": 432679.538001814,
+   "mcap_usd": 32740.136368897,
+   "fdv_usd": 32740.136368897,
+   "unique_traders_h24": 17979,
+   "buys_h24": 16488,
+   "sells_h24": 7904,
+   "buyers_h24": 15117,
+   "sellers_h24": 6577,
+   "age_hours": 22.73,
+   "created_at": "2026-12-11T19:48:14Z",
+   "score": 49,
+   "raw_score": 62,
+   "grade": "D",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $11,567 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 13.2x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 15,
+     "max": 15,
+     "note": "17,979 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 11,
+     "max": 15,
+     "note": "Buyer-heavy \u2014 15,117 buyers vs 6,577 sellers",
+     "kind": "neutral"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 6,
+     "max": 15,
+     "note": "Pool is only 23 hours old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+34%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Volume is 13.2x market cap in 24h \u2014 heavily traded",
+    "17,979 unique traders in 24h \u2014 broad participation"
+   ],
+   "risks": [
+    "Liquidity under $25K ($11,567) \u2014 capped at D",
+    "Thin liquidity \u2014 only $11,567 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/B87WjwwFcLq2s2gS6M5bytTZtpsxLQkhM4c2UBM2AXqZ",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+   "name": "MERKLE / SOL",
+   "symbol": "MERKLE",
+   "token_address": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB",
+   "dex": "raydium",
+   "price_usd": 5.3533922412271704e-05,
+   "change_h24": 39.1,
+   "change_h1": -0.259,
+   "reserve_usd": 14398.3733,
+   "volume_h24": 367565.972468095,
+   "mcap_usd": 52507.3551686106,
+   "fdv_usd": 52507.3551686106,
+   "unique_traders_h24": 1252,
+   "buys_h24": 4049,
+   "sells_h24": 3109,
+   "buyers_h24": 1068,
+   "sellers_h24": 950,
+   "age_hours": 36.4,
+   "created_at": "2026-12-11T06:08:28Z",
+   "score": 49,
+   "raw_score": 66,
+   "grade": "D",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $14,398 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 7.0x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,252 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 1,068 buyers vs 950 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 9,
+     "max": 15,
+     "note": "Pool is 1.5 days old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+39%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Volume is 7.0x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 1,068 buyers vs 950 sellers"
+   ],
+   "risks": [
+    "Liquidity under $25K ($14,398) \u2014 capped at D",
+    "Thin liquidity \u2014 only $14,398 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+   "name": "\u30d1\u30f3\u30c1 / SOL",
+   "symbol": "\u30d1\u30f3\u30c1",
+   "token_address": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+   "dex": "pumpswap",
+   "price_usd": 2.763742037425715e-05,
+   "change_h24": -71.709,
+   "change_h1": -15.572,
+   "reserve_usd": 11935.3058,
+   "volume_h24": 226452.621238766,
+   "mcap_usd": 27126.7063127049,
+   "fdv_usd": 27126.7063127049,
+   "unique_traders_h24": 1641,
+   "buys_h24": 3805,
+   "sells_h24": 3066,
+   "buyers_h24": 1093,
+   "sellers_h24": 1338,
+   "age_hours": 33.99,
+   "created_at": "2026-12-11T08:32:45Z",
+   "score": 49,
+   "raw_score": 53,
+   "grade": "D",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $11,935 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 8.3x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,641 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 10,
+     "max": 15,
+     "note": "Slightly seller-heavy \u2014 1,093 buyers vs 1,338 sellers",
+     "kind": "neutral"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 9,
+     "max": 15,
+     "note": "Pool is 1.4 days old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 2,
+     "max": 10,
+     "note": "Down -72% in 24h \u2014 heavy damage",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Volume is 8.3x market cap in 24h \u2014 heavily traded",
+    "1,641 unique traders in 24h \u2014 broad participation"
+   ],
+   "risks": [
+    "Liquidity under $25K ($11,935) \u2014 capped at D",
+    "Thin liquidity \u2014 only $11,935 in reserve; exits will slip hard",
+    "Down -72% in 24h \u2014 heavy damage"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
+   "name": "PUNCH / STONK",
+   "symbol": "PUNCH",
+   "token_address": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+   "dex": "raydium",
+   "price_usd": 8.56821650443265e-05,
+   "change_h24": -12.464,
+   "change_h1": -9.656,
+   "reserve_usd": 21975.0776,
+   "volume_h24": 189110.596284631,
+   "mcap_usd": 87723.501698575,
+   "fdv_usd": 87723.501698575,
+   "unique_traders_h24": 1063,
+   "buys_h24": 1849,
+   "sells_h24": 1847,
+   "buyers_h24": 784,
+   "sellers_h24": 771,
+   "age_hours": 33.42,
+   "created_at": "2026-12-11T09:06:49Z",
+   "score": 49,
+   "raw_score": 66,
+   "grade": "D",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $21,975 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 2.2x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 12,
+     "max": 15,
+     "note": "1,063 unique traders in 24h \u2014 broad participation",
+     "kind": "pro"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 784 buyers vs 771 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 9,
+     "max": 15,
+     "note": "Pool is 1.4 days old",
+     "kind": "neutral"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-12%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Volume is 2.2x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 784 buyers vs 771 sellers"
+   ],
+   "risks": [
+    "Liquidity under $25K ($21,975) \u2014 capped at D",
+    "Thin liquidity \u2014 only $21,975 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+   "name": "Suzy / SOL",
+   "symbol": "Suzy",
+   "token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "dex": "pumpswap",
+   "price_usd": 8.498788462783978e-05,
+   "change_h24": 62.74,
+   "change_h1": -22.655,
+   "reserve_usd": 21311.927,
+   "volume_h24": 75218.607211219,
+   "mcap_usd": 84285.8720207578,
+   "fdv_usd": 84285.8720207578,
+   "unique_traders_h24": 603,
+   "buys_h24": 988,
+   "sells_h24": 882,
+   "buyers_h24": 433,
+   "sellers_h24": 459,
+   "age_hours": 198.02,
+   "created_at": "2026-12-04T12:30:50Z",
+   "score": 49,
+   "raw_score": 62,
+   "grade": "D",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $21,312 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.89 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 10,
+     "max": 15,
+     "note": "603 unique traders in 24h",
+     "kind": "neutral"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 433 buyers vs 459 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 13,
+     "max": 15,
+     "note": "Pool is 8 days old",
+     "kind": "pro"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+63%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 433 buyers vs 459 sellers",
+    "Pool is 8 days old"
+   ],
+   "risks": [
+    "Liquidity under $25K ($21,312) \u2014 capped at D",
+    "Thin liquidity \u2014 only $21,312 in reserve; exits will slip hard"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+   "sources": [
+    "trending"
+   ]
+  },
+  {
+   "pool_address": "8EiEHkijCCimPTBDk6LgJJfRCQ9v3Trw5S7phQJMkZBA",
+   "name": "BSP / SOL",
+   "symbol": "BSP",
+   "token_address": "3dLoQ46gkEuPPex63UudvG9QWXrcZtCoKNmbcqHQzHxe",
+   "dex": "pumpswap",
+   "price_usd": 6.085184702981985e-06,
+   "change_h24": 4.756,
+   "change_h1": 4.756,
+   "reserve_usd": 10624.9964,
+   "volume_h24": 847.0208960646,
+   "mcap_usd": 5863.602344,
+   "fdv_usd": 5863.602344,
+   "unique_traders_h24": 29,
+   "buys_h24": 28,
+   "sells_h24": 8,
+   "buyers_h24": 28,
+   "sellers_h24": 8,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:35Z",
+   "score": 29,
+   "raw_score": 29,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 5,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $10,625 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.14 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 1,
+     "max": 15,
+     "note": "Only 29 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 7,
+     "max": 15,
+     "note": "Very one-sided buying (78% buyers) \u2014 frothy, often manufactured",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+5%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+5%)"
+   ],
+   "risks": [
+    "Pool is minutes old \u2014 pure launch noise",
+    "Only 29 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/8EiEHkijCCimPTBDk6LgJJfRCQ9v3Trw5S7phQJMkZBA",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "5qsrUxNp51FcxGqSx1xwmjGGb4LoAyU3howhoF9FQ7XQ",
+   "name": "Tastebuds / SOL",
+   "symbol": "Tastebuds",
+   "token_address": "4cEUJNenFoey62WNWdPs5dLx18uWzDCDxE2fnsNw2JAf",
+   "dex": "pump-fun",
+   "price_usd": 3.7167859888891916e-06,
+   "change_h24": 16.763,
+   "change_h1": 16.763,
+   "reserve_usd": 2610.1261,
+   "volume_h24": 3667.8628578919,
+   "mcap_usd": 4183.397037,
+   "fdv_usd": 4183.397037,
+   "unique_traders_h24": 43,
+   "buys_h24": 47,
+   "sells_h24": 11,
+   "buyers_h24": 43,
+   "sellers_h24": 9,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:46Z",
+   "score": 24,
+   "raw_score": 30,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $2,610 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.88 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 1,
+     "max": 15,
+     "note": "Only 43 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 7,
+     "max": 15,
+     "note": "Very one-sided buying (83% buyers) \u2014 frothy, often manufactured",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+17%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+17%)",
+    "Volume/mcap 0.88 \u2014 active"
+   ],
+   "risks": [
+    "Liquidity under $5K ($2,610) \u2014 an exit is theoretical",
+    "Thin liquidity \u2014 only $2,610 in reserve; exits will slip hard",
+    "Pool is minutes old \u2014 pure launch noise"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/5qsrUxNp51FcxGqSx1xwmjGGb4LoAyU3howhoF9FQ7XQ",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "7hnSNvUnuGDtQ6994VJrSZpBYQPAWiWeqD8w9xgJRbZ9",
+   "name": "TASTEBUDS / SOL",
+   "symbol": "TASTEBUDS",
+   "token_address": "3d3cfsVLugk7YLgqvvXLAXfDBFV4o5BdBECjhu8VSv4T",
+   "dex": "pump-fun",
+   "price_usd": 1.7097627716764353e-06,
+   "change_h24": -26.316,
+   "change_h1": -26.316,
+   "reserve_usd": 1362.8211,
+   "volume_h24": 3435.9567882665,
+   "mcap_usd": 1709.762772,
+   "fdv_usd": 1709.762772,
+   "unique_traders_h24": 38,
+   "buys_h24": 43,
+   "sells_h24": 54,
+   "buyers_h24": 37,
+   "sellers_h24": 33,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:40Z",
+   "score": 24,
+   "raw_score": 36,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,363 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 15,
+     "max": 15,
+     "note": "Volume is 2.0x market cap in 24h \u2014 heavily traded",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 1,
+     "max": 15,
+     "note": "Only 38 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 37 buyers vs 33 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -26% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Volume is 2.0x market cap in 24h \u2014 heavily traded",
+    "Balanced flow \u2014 37 buyers vs 33 sellers"
+   ],
+   "risks": [
+    "Liquidity under $5K ($1,363) \u2014 an exit is theoretical",
+    "Thin liquidity \u2014 only $1,363 in reserve; exits will slip hard",
+    "Pool is minutes old \u2014 pure launch noise"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/7hnSNvUnuGDtQ6994VJrSZpBYQPAWiWeqD8w9xgJRbZ9",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "3w3UJyQXyV37zdTkvJAAuachyk3MUUHohr9FF98x1JwF",
+   "name": "CORKY / SOL",
+   "symbol": "CORKY",
+   "token_address": "63MsHFVWzZGz9b974nQHyaWageBimU552aLJ1wZYpump",
+   "dex": "pump-fun",
+   "price_usd": 6.2855511217928885e-06,
+   "change_h24": 92.223,
+   "change_h1": 92.223,
+   "reserve_usd": 3846.24638780981,
+   "volume_h24": 1949.8891381482,
+   "mcap_usd": 4797.309542,
+   "fdv_usd": 4797.309542,
+   "unique_traders_h24": 45,
+   "buys_h24": 51,
+   "sells_h24": 19,
+   "buyers_h24": 43,
+   "sellers_h24": 10,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:53Z",
+   "score": 24,
+   "raw_score": 24,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $3,846 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.41 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 1,
+     "max": 15,
+     "note": "Only 45 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 7,
+     "max": 15,
+     "note": "Very one-sided buying (81% buyers) \u2014 frothy, often manufactured",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+92%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Thin liquidity \u2014 only $3,846 in reserve; exits will slip hard",
+    "Pool is minutes old \u2014 pure launch noise"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/3w3UJyQXyV37zdTkvJAAuachyk3MUUHohr9FF98x1JwF",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "FdMHzbFNqfMYwQtApadeYEjNU9QiL3GsBxrHGmiBNGv6",
+   "name": "TASTEBUDS / SOL",
+   "symbol": "TASTEBUDS",
+   "token_address": "6rYv6MTj31rjgHmT2vjFc1sa7gpGdhZ7JD8xFKR3pump",
+   "dex": "pump-fun",
+   "price_usd": 1.7349082689930672e-06,
+   "change_h24": 4.079,
+   "change_h1": 4.079,
+   "reserve_usd": 1373.3644,
+   "volume_h24": 354.9967407835,
+   "mcap_usd": 1734.908269,
+   "fdv_usd": 1734.908269,
+   "unique_traders_h24": 6,
+   "buys_h24": 7,
+   "sells_h24": 6,
+   "buyers_h24": 6,
+   "sellers_h24": 5,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:52Z",
+   "score": 24,
+   "raw_score": 31,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,373 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 6,
+     "max": 15,
+     "note": "Volume/mcap 0.20 \u2014 light activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 6 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 6 buyers vs 5 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+4%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 6 buyers vs 5 sellers",
+    "Orderly 24h move (+4%)"
+   ],
+   "risks": [
+    "Liquidity under $5K ($1,373) \u2014 an exit is theoretical",
+    "Thin liquidity \u2014 only $1,373 in reserve; exits will slip hard",
+    "Only 6 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/FdMHzbFNqfMYwQtApadeYEjNU9QiL3GsBxrHGmiBNGv6",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "J6w158LF5KkphsbGc6tmzLAq3U4y4eTaX1sYbbSQG9Sg",
+   "name": "KRILLION / SOL",
+   "symbol": "KRILLION",
+   "token_address": "HskMiXB2p73mTneLbCH3G7m9aH1hogUgDB7SRUSHpump",
+   "dex": "pump-fun",
+   "price_usd": 3.3101727195658094e-07,
+   "change_h24": -75.559,
+   "change_h1": -75.559,
+   "reserve_usd": 1788.223,
+   "volume_h24": 264.7984538909,
+   "mcap_usd": 786.5981128,
+   "fdv_usd": 786.5981128,
+   "unique_traders_h24": 12,
+   "buys_h24": 51,
+   "sells_h24": 47,
+   "buyers_h24": 12,
+   "sellers_h24": 8,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:37Z",
+   "score": 24,
+   "raw_score": 26,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,788 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.34 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 12 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 12 buyers vs 8 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 2,
+     "max": 10,
+     "note": "Down -76% in 24h \u2014 heavy damage",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 12 buyers vs 8 sellers"
+   ],
+   "risks": [
+    "Liquidity under $5K ($1,788) \u2014 an exit is theoretical",
+    "Thin liquidity \u2014 only $1,788 in reserve; exits will slip hard",
+    "Only 12 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/J6w158LF5KkphsbGc6tmzLAq3U4y4eTaX1sYbbSQG9Sg",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "AkcEi3UU5ZfccjacW6s2BdPDXTCZ5HxRsJaFzAFt4o2c",
+   "name": "sol / SOL",
+   "symbol": "sol",
+   "token_address": "7u1WD8iCCUFyz96MHKxcMStQd29BUxjuzwh7zMyPpump",
+   "dex": "pump-fun",
+   "price_usd": 3.948837967544232e-07,
+   "change_h24": -76.856,
+   "change_h1": -76.856,
+   "reserve_usd": 329.8489,
+   "volume_h24": 203.1840253771,
+   "mcap_usd": 744.2774562,
+   "fdv_usd": 744.2774562,
+   "unique_traders_h24": 9,
+   "buys_h24": 50,
+   "sells_h24": 40,
+   "buyers_h24": 9,
+   "sellers_h24": 8,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:37Z",
+   "score": 24,
+   "raw_score": 26,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $330 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.27 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 9 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 9 buyers vs 8 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 2,
+     "max": 10,
+     "note": "Down -77% in 24h \u2014 heavy damage",
+     "kind": "risk"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 9 buyers vs 8 sellers"
+   ],
+   "risks": [
+    "Liquidity under $5K ($330) \u2014 an exit is theoretical",
+    "Thin liquidity \u2014 only $330 in reserve; exits will slip hard",
+    "Only 9 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/AkcEi3UU5ZfccjacW6s2BdPDXTCZ5HxRsJaFzAFt4o2c",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "DSDnD8Fud2Ph5Ko5qEAs3L5zSSzXydoMKmdSmhs1PpHR",
+   "name": "MrBeast / SOL",
+   "symbol": "MrBeast",
+   "token_address": "7AaEaRG4FUqmm1fJH28AzgGBojvBLCV6ZFZ3wpmypump",
+   "dex": "pump-fun",
+   "price_usd": 1.059509214778014e-06,
+   "change_h24": -3.102,
+   "change_h1": -3.102,
+   "reserve_usd": 853.0965,
+   "volume_h24": 201.9241940847,
+   "mcap_usd": 3122.729492,
+   "fdv_usd": 3122.729492,
+   "unique_traders_h24": 11,
+   "buys_h24": 36,
+   "sells_h24": 25,
+   "buyers_h24": 11,
+   "sellers_h24": 8,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:49Z",
+   "score": 24,
+   "raw_score": 28,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $853 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.06 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 11 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 15,
+     "max": 15,
+     "note": "Balanced flow \u2014 11 buyers vs 8 sellers",
+     "kind": "pro"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-3%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Balanced flow \u2014 11 buyers vs 8 sellers",
+    "Orderly 24h move (-3%)"
+   ],
+   "risks": [
+    "Liquidity under $5K ($853) \u2014 an exit is theoretical",
+    "Thin liquidity \u2014 only $853 in reserve; exits will slip hard",
+    "Only 11 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/DSDnD8Fud2Ph5Ko5qEAs3L5zSSzXydoMKmdSmhs1PpHR",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "FgF99uMRVK8PYfJjk7gWS3urCszwrk5y6tNU2DEJD87c",
+   "name": "\u5c0f\u9cb8\u9c7c / SOL",
+   "symbol": "\u5c0f\u9cb8\u9c7c",
+   "token_address": "CS9zq14f9dpjphMqxSvHh3ccMYvXARcM6Ye7UTTrnRx8",
+   "dex": "pump-fun",
+   "price_usd": 1.6439306755785943e-06,
+   "change_h24": -40.312,
+   "change_h1": -40.312,
+   "reserve_usd": 1303.8563,
+   "volume_h24": 828.6532857065,
+   "mcap_usd": 1643.930676,
+   "fdv_usd": 1643.930676,
+   "unique_traders_h24": 12,
+   "buys_h24": 5,
+   "sells_h24": 17,
+   "buyers_h24": 5,
+   "sellers_h24": 12,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:03Z",
+   "score": 23,
+   "raw_score": 23,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,304 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 12,
+     "max": 15,
+     "note": "Volume/mcap 0.50 \u2014 active",
+     "kind": "pro"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 12 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 6,
+     "max": 15,
+     "note": "Seller-heavy \u2014 5 buyers vs 12 sellers",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -40% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [
+    "Volume/mcap 0.50 \u2014 active"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,304 in reserve; exits will slip hard",
+    "Only 12 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/FgF99uMRVK8PYfJjk7gWS3urCszwrk5y6tNU2DEJD87c",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "J78fi17i9N4MQhSPZCLac1BE34pCxZpGKMdGNWdZmNZY",
+   "name": "IANG / SOL",
+   "symbol": "IANG",
+   "token_address": "4jFSRmKMFrCBznw4JMkDqiSSFJMmkUzJRGfyGnUNqwZ9",
+   "dex": "pump-fun",
+   "price_usd": 1.6038445385203378e-06,
+   "change_h24": -16.469,
+   "change_h1": -16.469,
+   "reserve_usd": 1274.2683,
+   "volume_h24": 692.1066038012,
+   "mcap_usd": 1603.844539,
+   "fdv_usd": 1603.844539,
+   "unique_traders_h24": 3,
+   "buys_h24": 2,
+   "sells_h24": 3,
+   "buyers_h24": 2,
+   "sellers_h24": 3,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:40Z",
+   "score": 21,
+   "raw_score": 21,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,274 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 9,
+     "max": 15,
+     "note": "Volume/mcap 0.43 \u2014 moderate activity",
+     "kind": "neutral"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-16%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (-16%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,274 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/J78fi17i9N4MQhSPZCLac1BE34pCxZpGKMdGNWdZmNZY",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "GZtMi3Eb71XS9Pp74pCE8TA2DBdMYPbH8YUjntpSm8PV",
+   "name": "TASTEBUDS / SOL",
+   "symbol": "TASTEBUDS",
+   "token_address": "8sg7sR9oEij953MgVNBEtjT5QtJoPWP7vuag8UTvYoGe",
+   "dex": "pump-fun",
+   "price_usd": 1.6610793082789502e-06,
+   "change_h24": -3.003,
+   "change_h1": -3.003,
+   "reserve_usd": 1318.3372,
+   "volume_h24": 144.9881083905,
+   "mcap_usd": 1659.965561,
+   "fdv_usd": 1659.965561,
+   "unique_traders_h24": 5,
+   "buys_h24": 5,
+   "sells_h24": 3,
+   "buyers_h24": 5,
+   "sellers_h24": 3,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:41Z",
+   "score": 15,
+   "raw_score": 15,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,318 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.09 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 5 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-3%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (-3%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,318 in reserve; exits will slip hard",
+    "Only 5 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/GZtMi3Eb71XS9Pp74pCE8TA2DBdMYPbH8YUjntpSm8PV",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "13t2Lphv37xpf8gMUajpEvAVyJiJgKT5qU1VuFHyyGi7",
+   "name": "BBC / SOL",
+   "symbol": "BBC",
+   "token_address": "AdAhaw6bHX1uU2ShQ9TYbg37GxKS3woojhegHYxVpump",
+   "dex": "pump-fun",
+   "price_usd": 2.213603930509256e-06,
+   "change_h24": 34.705,
+   "change_h1": 34.705,
+   "reserve_usd": 1734.2011,
+   "volume_h24": 133.0465307304,
+   "mcap_usd": 4423.62337,
+   "fdv_usd": 4423.62337,
+   "unique_traders_h24": 3,
+   "buys_h24": 4,
+   "sells_h24": 2,
+   "buyers_h24": 3,
+   "sellers_h24": 2,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:45Z",
+   "score": 15,
+   "raw_score": 15,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,734 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.03 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+35%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+35%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,734 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/13t2Lphv37xpf8gMUajpEvAVyJiJgKT5qU1VuFHyyGi7",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "8ma44zDj2DU2Gtdi9Yr8sfajSwjWz4aH73e296QsLFez",
+   "name": "SCAT / SOL",
+   "symbol": "SCAT",
+   "token_address": "BrAQzhjjja6rMHkqThgeQM99zcudemMz2PbUEXChEggq",
+   "dex": "pump-fun",
+   "price_usd": 3.642609528956803e-06,
+   "change_h24": -1.264,
+   "change_h1": -1.264,
+   "reserve_usd": 0.0,
+   "volume_h24": 108.5257017857,
+   "mcap_usd": 2912.66008,
+   "fdv_usd": 2912.66008,
+   "unique_traders_h24": 7,
+   "buys_h24": 4,
+   "sells_h24": 4,
+   "buyers_h24": 4,
+   "sellers_h24": 4,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:12Z",
+   "score": 15,
+   "raw_score": 15,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.04 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 7 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-1%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (-1%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+    "Only 7 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/8ma44zDj2DU2Gtdi9Yr8sfajSwjWz4aH73e296QsLFez",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "2X2p8rhXbNcvMs3CR8Zj1L6vizmr6bLRft3xSL5wiFLx",
+   "name": "TASTEBUDS / SOL",
+   "symbol": "TASTEBUDS",
+   "token_address": "B9b3dd5P3hjV25a88Rb78cvkm4sk78sPt7DPhJxepump",
+   "dex": "pump-fun",
+   "price_usd": 1.6059310266425709e-06,
+   "change_h24": 5.967,
+   "change_h1": 5.967,
+   "reserve_usd": 0.0,
+   "volume_h24": 100.1872878879,
+   "mcap_usd": 1800.657945,
+   "fdv_usd": 1800.657945,
+   "unique_traders_h24": 2,
+   "buys_h24": 2,
+   "sells_h24": 0,
+   "buyers_h24": 2,
+   "sellers_h24": 0,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:14Z",
+   "score": 15,
+   "raw_score": 15,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.06 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+6%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+6%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+    "Only 2 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/2X2p8rhXbNcvMs3CR8Zj1L6vizmr6bLRft3xSL5wiFLx",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "8phH4ccUgMcWVE4c8oN6eaCgHdqVmT6PGPzLeoRstx5G",
+   "name": "DARIOSHORSE / SOL",
+   "symbol": "DARIOSHORSE",
+   "token_address": "TPoDsBSiy1MD9ANdPe7F4KZJds546s5LoCN2ERDpump",
+   "dex": "pump-fun",
+   "price_usd": 1.7286185455973525e-06,
+   "change_h24": 5.01,
+   "change_h1": 5.01,
+   "reserve_usd": 1388.5898,
+   "volume_h24": 85.4895982459,
+   "mcap_usd": 1752.824952,
+   "fdv_usd": 1752.824952,
+   "unique_traders_h24": 6,
+   "buys_h24": 6,
+   "sells_h24": 0,
+   "buyers_h24": 6,
+   "sellers_h24": 0,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:37Z",
+   "score": 15,
+   "raw_score": 15,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,389 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 3,
+     "max": 15,
+     "note": "Volume/mcap 0.05 \u2014 quiet",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 6 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+5%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+5%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,389 in reserve; exits will slip hard",
+    "Only 6 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/8phH4ccUgMcWVE4c8oN6eaCgHdqVmT6PGPzLeoRstx5G",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "BmUuvMZa6i8WqUEnWyiuuUxWA5LZHSzU6dhfmdfrHMfM",
+   "name": "SATINU / SOL",
+   "symbol": "SATINU",
+   "token_address": "5c7mrHLN77omwy7z1wg5Fr1FkrbLgFs9yZ4ftX1dpump",
+   "dex": "pump-fun",
+   "price_usd": 1.8583271421628966e-06,
+   "change_h24": -4.432,
+   "change_h1": -4.432,
+   "reserve_usd": 561.3511,
+   "volume_h24": 66.6594429519,
+   "mcap_usd": 3083.851956,
+   "fdv_usd": 3083.851956,
+   "unique_traders_h24": 4,
+   "buys_h24": 12,
+   "sells_h24": 8,
+   "buyers_h24": 4,
+   "sellers_h24": 2,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:55Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $561 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.02 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 4 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-4%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (-4%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $561 in reserve; exits will slip hard",
+    "Only 4 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/BmUuvMZa6i8WqUEnWyiuuUxWA5LZHSzU6dhfmdfrHMfM",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "2dAVkLFWJXLLxoWJ8pgCMKXh6YWRZB3pAk6ktzgvok6V",
+   "name": "BBC / SOL",
+   "symbol": "BBC",
+   "token_address": "5zocHjxsAF92mcqVtWvTce5tWXWRKu1gSWef1Y1zpump",
+   "dex": "pump-fun",
+   "price_usd": 1.1524332532806989e-06,
+   "change_h24": 3.188,
+   "change_h1": 3.188,
+   "reserve_usd": 1696.85412072078,
+   "volume_h24": 55.0758873593,
+   "mcap_usd": 3395.599838,
+   "fdv_usd": 3395.599838,
+   "unique_traders_h24": 2,
+   "buys_h24": 2,
+   "sells_h24": 0,
+   "buyers_h24": 2,
+   "sellers_h24": 0,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:03Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,697 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.02 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+3%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+3%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,697 in reserve; exits will slip hard",
+    "Only 2 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/2dAVkLFWJXLLxoWJ8pgCMKXh6YWRZB3pAk6ktzgvok6V",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "6iEu9215kNVcqj8h21sVjzo6r69EefvFAuP1cDY7KjGt",
+   "name": "cap / SOL",
+   "symbol": "cap",
+   "token_address": "AhKse6YxmvyLEhyQfJaNA6HXRv8NZHyZgSCMxjAZpump",
+   "dex": "pump-fun",
+   "price_usd": 9.993121534419981e-07,
+   "change_h24": 0.0,
+   "change_h1": 0.0,
+   "reserve_usd": 845.595418926998,
+   "volume_h24": 27.9453537504,
+   "mcap_usd": 3263.388202,
+   "fdv_usd": 3263.388202,
+   "unique_traders_h24": 1,
+   "buys_h24": 1,
+   "sells_h24": 0,
+   "buyers_h24": 1,
+   "sellers_h24": 0,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:03Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $846 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.01 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 1 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+0%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+0%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $846 in reserve; exits will slip hard",
+    "Only 1 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/6iEu9215kNVcqj8h21sVjzo6r69EefvFAuP1cDY7KjGt",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "73AGEJLYNc2nhpvEaU9pLk48zrioJfdAi5iyz6mQ3H4X",
+   "name": "USA / SOL",
+   "symbol": "USA",
+   "token_address": "G1kW8JVkBaBi3VVPcifEF12YgszGiJwCtziueYSApump",
+   "dex": "pump-fun",
+   "price_usd": 1.831424583638673e-06,
+   "change_h24": 13.875,
+   "change_h1": 13.875,
+   "reserve_usd": 1451.5680974822,
+   "volume_h24": 27.2669101664,
+   "mcap_usd": 3662.849168,
+   "fdv_usd": 3662.849168,
+   "unique_traders_h24": 3,
+   "buys_h24": 5,
+   "sells_h24": 5,
+   "buyers_h24": 3,
+   "sellers_h24": 3,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:34Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,452 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.01 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+14%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+14%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,452 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/73AGEJLYNc2nhpvEaU9pLk48zrioJfdAi5iyz6mQ3H4X",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "7HPNpuwjhN8Lxb9eKuj7jG6ypgyRjJopDQnHHeqkZfW3",
+   "name": "LaMisery / SOL",
+   "symbol": "LaMisery",
+   "token_address": "ALNwDe1waZihvu31ERPdehWWjRtEqcHPjtWCVjP7pump",
+   "dex": "pump-fun",
+   "price_usd": 1.540192969044073e-06,
+   "change_h24": 0.694,
+   "change_h1": 0.694,
+   "reserve_usd": 0.0,
+   "volume_h24": 23.2837634616,
+   "mcap_usd": 3044.551216,
+   "fdv_usd": 3044.551216,
+   "unique_traders_h24": 2,
+   "buys_h24": 3,
+   "sells_h24": 1,
+   "buyers_h24": 2,
+   "sellers_h24": 1,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:08Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.01 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+1%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+1%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+    "Only 2 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/7HPNpuwjhN8Lxb9eKuj7jG6ypgyRjJopDQnHHeqkZfW3",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "7Coh9K7A44DfMCRZMV4m2XSMcx9gpRn192Ew6PPZZWw",
+   "name": "house / SOL",
+   "symbol": "house",
+   "token_address": "66dpXqREZPpExJGHqmGStsVUTNZTAdFPbpFmJfa2pump",
+   "dex": "pump-fun",
+   "price_usd": 1.0041410455962074e-06,
+   "change_h24": -5.911,
+   "change_h1": -5.911,
+   "reserve_usd": 1197.74111858318,
+   "volume_h24": 14.9901706119,
+   "mcap_usd": 3031.36544,
+   "fdv_usd": 3031.36544,
+   "unique_traders_h24": 3,
+   "buys_h24": 6,
+   "sells_h24": 5,
+   "buyers_h24": 3,
+   "sellers_h24": 2,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:58Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,198 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-6%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (-6%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,198 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/7Coh9K7A44DfMCRZMV4m2XSMcx9gpRn192Ew6PPZZWw",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "BDY3kzaCJ1C6fVq63SwCM3BsvVCdRhFxK7VqoAGYHrSk",
+   "name": "PUMPMAS / SOL",
+   "symbol": "PUMPMAS",
+   "token_address": "AwDr9HKZvZiB7HTJbnem9GjbAqDsJFk5JVbCyojtfutJ",
+   "dex": "meteora-damm-v2",
+   "price_usd": 4.659738373648208e-05,
+   "change_h24": 1.424,
+   "change_h1": 1.424,
+   "reserve_usd": 0.0,
+   "volume_h24": 14.9052389426,
+   "mcap_usd": 46597.38374,
+   "fdv_usd": 46597.38374,
+   "unique_traders_h24": 5,
+   "buys_h24": 3,
+   "sells_h24": 2,
+   "buyers_h24": 3,
+   "sellers_h24": 2,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:08Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 5 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+1%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+1%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+    "Only 5 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/BDY3kzaCJ1C6fVq63SwCM3BsvVCdRhFxK7VqoAGYHrSk",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "9J6MJxPR5U3ydcV5A4o5DXtrFesPaxQquUm2dqEKDrCn",
+   "name": "cawfee / SOL",
+   "symbol": "cawfee",
+   "token_address": "s4hQNb3qz3S6nBGuMQzuuv1WwVvPRkfvtSpGmAQKrqW",
+   "dex": "pump-fun",
+   "price_usd": 1.6225414359776247e-06,
+   "change_h24": 0.0,
+   "change_h1": 0.0,
+   "reserve_usd": 0.0,
+   "volume_h24": 5.6184361218,
+   "mcap_usd": 1622.541436,
+   "fdv_usd": 1622.541436,
+   "unique_traders_h24": 1,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "buyers_h24": 0,
+   "sellers_h24": 1,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:14Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 1 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+0%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+0%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $0 in reserve; exits will slip hard",
+    "Only 1 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/9J6MJxPR5U3ydcV5A4o5DXtrFesPaxQquUm2dqEKDrCn",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "F6G2BZFUtvnYAhdM9RM3ehXPFzZndmU1uXmZWXkYV2Sc",
+   "name": "TASTEBUDS / SOL",
+   "symbol": "TASTEBUDS",
+   "token_address": "AwFAz4Y8pLEFGCfVWsSNijTsChL5KMzKqDPb9ShPpump",
+   "dex": "pump-fun",
+   "price_usd": 1.6066490778466133e-06,
+   "change_h24": -0.85,
+   "change_h1": -0.85,
+   "reserve_usd": 1291.46145023703,
+   "volume_h24": 1.2700809152,
+   "mcap_usd": 1853.921052,
+   "fdv_usd": 1853.921052,
+   "unique_traders_h24": 2,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "buyers_h24": 1,
+   "sellers_h24": 1,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:05Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,291 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (-1%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (-1%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,291 in reserve; exits will slip hard",
+    "Only 2 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/F6G2BZFUtvnYAhdM9RM3ehXPFzZndmU1uXmZWXkYV2Sc",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "CFEbYnJG3o1yZvESw6aYV4NsdsGd8iRRJF8DM9NMpZWj",
+   "name": "$CUTE / SOL",
+   "symbol": "$CUTE",
+   "token_address": "1vV2XtRy4HBdye6C5hVW1tJCAtsLphXDHGDUuUupump",
+   "dex": "pump-fun",
+   "price_usd": 1.6068815318800093e-06,
+   "change_h24": 0.0,
+   "change_h1": 0.0,
+   "reserve_usd": 1274.41685129154,
+   "volume_h24": 1.1420867782,
+   "mcap_usd": 1606.881532,
+   "fdv_usd": 1606.881532,
+   "unique_traders_h24": 1,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "buyers_h24": 0,
+   "sellers_h24": 1,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:48Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $1,274 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 1 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+0%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+0%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $1,274 in reserve; exits will slip hard",
+    "Only 1 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/CFEbYnJG3o1yZvESw6aYV4NsdsGd8iRRJF8DM9NMpZWj",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "CNJpcztygVGtTDLnRjy8FUThknbmJmdunnjJuZfRJBrk",
+   "name": "Crystal / Snowball",
+   "symbol": "Crystal",
+   "token_address": "42EqFDqGy68Uo5SWx8ZM3jnrMbWJApcKhAx4iWFspump",
+   "dex": "pump-fun",
+   "price_usd": 9.128220666001155e-07,
+   "change_h24": 0.0,
+   "change_h1": 0.0,
+   "reserve_usd": 723.959181020551,
+   "volume_h24": 0.05448809511,
+   "mcap_usd": 912.8220666,
+   "fdv_usd": 912.8220666,
+   "unique_traders_h24": 1,
+   "buys_h24": 1,
+   "sells_h24": 0,
+   "buyers_h24": 1,
+   "sellers_h24": 0,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:37Z",
+   "score": 13,
+   "raw_score": 13,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $724 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 1 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 10,
+     "max": 10,
+     "note": "Orderly 24h move (+0%)",
+     "kind": "pro"
+    }
+   ],
+   "pros": [
+    "Orderly 24h move (+0%)"
+   ],
+   "risks": [
+    "Thin liquidity \u2014 only $724 in reserve; exits will slip hard",
+    "Only 1 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/CNJpcztygVGtTDLnRjy8FUThknbmJmdunnjJuZfRJBrk",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "35A7nYsYDtJTSbxtUkbKJX6awgDKF1WtDnVbk9qsq9z7",
+   "name": "BOB / USDC",
+   "symbol": "BOB",
+   "token_address": "kEsEWBXnNjzPgpHr2ov2uzLdE5zYLnQWZqzBaJypump",
+   "dex": "pump-fun",
+   "price_usd": 6.726104307893097e-06,
+   "change_h24": 67.228,
+   "change_h1": 67.228,
+   "reserve_usd": 5313.647,
+   "volume_h24": 26.4380064864,
+   "mcap_usd": 13452.208616,
+   "fdv_usd": 13452.208616,
+   "unique_traders_h24": 2,
+   "buys_h24": 4,
+   "sells_h24": 2,
+   "buyers_h24": 1,
+   "sellers_h24": 2,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:30:45Z",
+   "score": 12,
+   "raw_score": 12,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 2,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $5,314 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+67%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+    "Pool is minutes old \u2014 pure launch noise"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/35A7nYsYDtJTSbxtUkbKJX6awgDKF1WtDnVbk9qsq9z7",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "AJaLanPzP35eSiRPwSNuMiBXy8jY57aNL6d7HcdPcq8K",
+   "name": ";) / SOL",
+   "symbol": ";)",
+   "token_address": "8jwoaEaDLFbNi4nz8Rkt72TSM5LsM7Hkn5FihHoGpump",
+   "dex": "pump-fun",
+   "price_usd": 2.798975487546204e-06,
+   "change_h24": 97.482,
+   "change_h1": 97.482,
+   "reserve_usd": 2212.16131703999,
+   "volume_h24": 24.3426324669,
+   "mcap_usd": 6383.865982,
+   "fdv_usd": 6383.865982,
+   "unique_traders_h24": 3,
+   "buys_h24": 6,
+   "sells_h24": 5,
+   "buyers_h24": 2,
+   "sellers_h24": 3,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:00Z",
+   "score": 10,
+   "raw_score": 10,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $2,212 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+97%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Thin liquidity \u2014 only $2,212 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/AJaLanPzP35eSiRPwSNuMiBXy8jY57aNL6d7HcdPcq8K",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "2dpE1s6sKATEkXeo5UqEtVxS1gJiBGTRYLg7esgLXgwZ",
+   "name": "SATINU / SOL",
+   "symbol": "SATINU",
+   "token_address": "E5j2sFoFJw7nGNX1gmxdtfvPNgBkttKphzVUNNXtpump",
+   "dex": "pump-fun",
+   "price_usd": 3.3945939008917393e-06,
+   "change_h24": 93.709,
+   "change_h1": 93.709,
+   "reserve_usd": 2682.65885058057,
+   "volume_h24": 23.5562097704,
+   "mcap_usd": 6231.904546,
+   "fdv_usd": 6231.904546,
+   "unique_traders_h24": 2,
+   "buys_h24": 6,
+   "sells_h24": 1,
+   "buyers_h24": 2,
+   "sellers_h24": 1,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:37Z",
+   "score": 10,
+   "raw_score": 10,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $2,683 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 2 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+94%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Thin liquidity \u2014 only $2,683 in reserve; exits will slip hard",
+    "Only 2 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/2dpE1s6sKATEkXeo5UqEtVxS1gJiBGTRYLg7esgLXgwZ",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "GP1rbzfmGw3yaUoxZkpycazpCHXNtzc8JFcPFkNsaTqR",
+   "name": "uinhim / SOL",
+   "symbol": "uinhim",
+   "token_address": "9m64MBjndfyu2hTTEf4LrXrzVmaEmgEDE1Gzo4bdpump",
+   "dex": "pump-fun",
+   "price_usd": 2.83615771612933e-06,
+   "change_h24": 76.144,
+   "change_h1": 76.144,
+   "reserve_usd": 2245.1916,
+   "volume_h24": 11.7870751202,
+   "mcap_usd": 5667.344732,
+   "fdv_usd": 5667.344732,
+   "unique_traders_h24": 3,
+   "buys_h24": 4,
+   "sells_h24": 1,
+   "buyers_h24": 3,
+   "sellers_h24": 1,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:00Z",
+   "score": 10,
+   "raw_score": 10,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $2,245 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.00 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 7,
+     "max": 10,
+     "note": "Strong 24h run (+76%) \u2014 hot but not parabolic",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Thin liquidity \u2014 only $2,245 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/GP1rbzfmGw3yaUoxZkpycazpCHXNtzc8JFcPFkNsaTqR",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "FP1tqKfuTkFsmD22JMwdnEBaUQBrzFsARuBV9BA8Xj2R",
+   "name": "YUMMY / SOL",
+   "symbol": "YUMMY",
+   "token_address": "AbSzwkH2jr3jESF5MPZEBbu7R7dYLBjXkYGRwgAJpump",
+   "dex": "pump-fun",
+   "price_usd": 1.1485487958536017e-06,
+   "change_h24": -20.192,
+   "change_h1": -20.192,
+   "reserve_usd": 553.5497,
+   "volume_h24": 74.3480271108,
+   "mcap_usd": 2564.296204,
+   "fdv_usd": 2564.296204,
+   "unique_traders_h24": 3,
+   "buys_h24": 27,
+   "sells_h24": 21,
+   "buyers_h24": 3,
+   "sellers_h24": 2,
+   "age_hours": 0.03,
+   "created_at": "2026-12-12T18:30:37Z",
+   "score": 8,
+   "raw_score": 8,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $554 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.03 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 5,
+     "max": 10,
+     "note": "Down -20% in 24h \u2014 falling, watch for a floor",
+     "kind": "neutral"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Thin liquidity \u2014 only $554 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/FP1tqKfuTkFsmD22JMwdnEBaUQBrzFsARuBV9BA8Xj2R",
+   "sources": [
+    "new"
+   ]
+  },
+  {
+   "pool_address": "EZ1X3EhQqqpNbfgZX17uR36Y4tgTrpQNWfk8EyYkdyvU",
+   "name": "$$$$$ / SOL",
+   "symbol": "$$$$$",
+   "token_address": "33QEUo8enbsjmt5PfWxHXzXAzK4Z4YXBKBc7z4rYpump",
+   "dex": "pump-fun",
+   "price_usd": 7.905619838605411e-07,
+   "change_h24": -54.019,
+   "change_h1": -54.019,
+   "reserve_usd": 588.7785,
+   "volume_h24": 17.0717590289,
+   "mcap_usd": 1480.7928568,
+   "fdv_usd": 1480.7928568,
+   "unique_traders_h24": 3,
+   "buys_h24": 10,
+   "sells_h24": 7,
+   "buyers_h24": 3,
+   "sellers_h24": 1,
+   "age_hours": 0.02,
+   "created_at": "2026-12-12T18:31:00Z",
+   "score": 5,
+   "raw_score": 5,
+   "grade": "F",
+   "factors": [
+    {
+     "key": "liquidity",
+     "label": "Liquidity",
+     "points": 0,
+     "max": 25,
+     "note": "Thin liquidity \u2014 only $589 in reserve; exits will slip hard",
+     "kind": "risk"
+    },
+    {
+     "key": "volume",
+     "label": "Volume health",
+     "points": 1,
+     "max": 15,
+     "note": "Volume/mcap 0.01 \u2014 nearly dormant",
+     "kind": "risk"
+    },
+    {
+     "key": "breadth",
+     "label": "Trader breadth",
+     "points": 0,
+     "max": 15,
+     "note": "Only 3 unique traders in 24h \u2014 a handful of wallets can move this",
+     "kind": "risk"
+    },
+    {
+     "key": "balance",
+     "label": "Buy/sell balance",
+     "points": 2,
+     "max": 15,
+     "note": "Too few traders in 24h to judge flow",
+     "kind": "risk"
+    },
+    {
+     "key": "age",
+     "label": "Pool age",
+     "points": 0,
+     "max": 15,
+     "note": "Pool is minutes old \u2014 pure launch noise",
+     "kind": "risk"
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum sanity",
+     "points": 2,
+     "max": 10,
+     "note": "Down -54% in 24h \u2014 heavy damage",
+     "kind": "risk"
+    }
+   ],
+   "pros": [],
+   "risks": [
+    "Thin liquidity \u2014 only $589 in reserve; exits will slip hard",
+    "Only 3 unique traders in 24h \u2014 a handful of wallets can move this"
+   ],
+   "geckoterminal_url": "https://www.geckoterminal.com/solana/pools/EZ1X3EhQqqpNbfgZX17uR36Y4tgTrpQNWfk8EyYkdyvU",
+   "sources": [
+    "new"
+   ]
+  }
+ ]
+}
