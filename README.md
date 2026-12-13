@@ -5,6 +5,10 @@
 Built for the **Long Tail hackathon** (CoinGecko API × Superteam) — Analytics track.
 Submissions close **Dec 15, 2026, 23:59 UTC** on Superteam Earn.
 
+**Live dashboard:** https://longtail-scout-sol.amplify.app/
+(deployed on AWS Amplify; serving the Dec 12, 2026 data pull —
+72 pools graded 4 A / 22 B / 8 C / 6 D / 32 F)
+
 ## What it does
 
 Solana's long tail launches thousands of pools a week; most are untradeable
@@ -55,16 +59,26 @@ python3 fetch_score.py
 - `index.html` — the dashboard (filters, search, sort, expandable scorecards)
 - `data.json` — generated snapshot (regenerated on every fetch)
 
-## Roadmap to submission
+## Status
 
-- [x] Scoring engine + live data pull (Dec 2)
-- [x] Dashboard v1 (Dec 2)
-- [ ] Analyst-plan key wired in (after hackathon registration)
-- [ ] Public GitHub repo
-- [ ] Public hosting (S3 static site)
-- [ ] Scheduled refresh (hourly)
+- [x] Scoring engine + live data pull
+- [x] Dashboard with grade filters, search, sort, and expandable scorecards
+- [x] CoinGecko Analyst-plan access connected (fetcher sends the key when
+  `COINGECKO_API_KEY` is set)
+- [x] Public GitHub repo — https://github.com/rm495-cmd/longtailscout
+- [x] Public hosting — AWS Amplify manual deploy,
+  https://longtail-scout-sol.amplify.app/
 - [ ] Demo video (≤ 3 min)
 - [ ] Superteam Earn submission (by Dec 15, 23:59 UTC)
+
+Data refresh is manual for the submission build: rerun `fetch_score.py`,
+then re-upload the deploy bundle (`index.html` + `data.json`) in Amplify.
+
+## Honest limits
+
+Grades use only what CoinGecko onchain data supports. Holder concentration,
+LP lock status, and contract safety are shown as explicit unknowns, not
+guessed. No wallet connection, no trading, no buy language.
 
 *Grades are a risk screen, not financial advice. Most new pools go to zero —
 the F pile is the point.*
