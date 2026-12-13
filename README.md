@@ -6,8 +6,7 @@ Built for the **Long Tail hackathon** (CoinGecko API × Superteam) — Analytics
 Submissions close **Dec 15, 2026, 23:59 UTC** on Superteam Earn.
 
 **Live dashboard:** https://longtail-scout-sol.amplify.app/
-(deployed on AWS Amplify; serving the Dec 12, 2026 data pull —
-72 pools graded 4 A / 22 B / 8 C / 6 D / 32 F)
+(deployed on AWS Amplify; data refreshed every 15 minutes — see Architecture)
 
 ## What it does
 
@@ -55,9 +54,17 @@ python3 fetch_score.py
 
 ## Files
 
-- `fetch_score.py` — data pull + deterministic scoring engine
+- `fetch_score.py` — data pull + deterministic scoring engine (local)
+- `lambda_function.py` — the same engine as an AWS Lambda refresher
 - `index.html` — the dashboard (filters, search, sort, expandable scorecards)
 - `data.json` — generated snapshot (regenerated on every fetch)
+
+## Architecture (live, every 15 minutes)
+
+EventBridge (every 15 minutes) → Lambda `longtail-scout-refresh` pulls new +
+trending Solana pools from the CoinGecko onchain API, scores them, and
+writes `data.json` to S3 → the Amplify dashboard reads it from S3.
+No manual re-uploads; the timestamp on the board is the last pull.
 
 ## Status
 
@@ -68,11 +75,9 @@ python3 fetch_score.py
 - [x] Public GitHub repo — https://github.com/rm495-cmd/longtailscout
 - [x] Public hosting — AWS Amplify manual deploy,
   https://longtail-scout-sol.amplify.app/
+- [x] 15-minute auto-refresh — Lambda + EventBridge → S3 → Amplify
 - [ ] Demo video (≤ 3 min)
 - [ ] Superteam Earn submission (by Dec 15, 23:59 UTC)
-
-Data refresh is manual for the submission build: rerun `fetch_score.py`,
-then re-upload the deploy bundle (`index.html` + `data.json`) in Amplify.
 
 ## Honest limits
 

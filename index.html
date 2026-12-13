@@ -179,7 +179,7 @@ function render(){
   $("#empty").style.display = rows.length ? "none" : "block";
 }
 
-fetch("data.json").then(r => r.json()).then(d => {
+fetch("https://longtail-scout-data.s3.us-east-2.amazonaws.com/data.json").then(r => r.json()).then(d => {
   DATA = d;
   const t = new Date(d.generated_at);
   $("#stamp").textContent = `${d.pool_count} pools · updated ${t.toLocaleString()} · ${d.data_source}`;
