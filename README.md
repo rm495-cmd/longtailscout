@@ -6,6 +6,8 @@ Built for the **Long Tail hackathon** (CoinGecko API × Superteam) — Analytics
 Submissions close **Dec 15, 2026, 23:59 UTC** on Superteam Earn.
 
 **Live dashboard:** https://longtail-scout-sol.amplify.app/
+
+**Demo video:** https://www.loom.com/share/670935864a1d4b25bed2b1d866c47f11
 (deployed on AWS Amplify; data refreshed every 15 minutes — see Architecture)
 
 ## What it does
