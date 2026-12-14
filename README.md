@@ -7,7 +7,7 @@ Submissions close **Dec 15, 2026, 23:59 UTC** on Superteam Earn.
 
 **Live dashboard:** https://longtail-scout-sol.amplify.app/
 
-**Demo video:** https://www.loom.com/share/670935864a1d4b25bed2b1d866c47f11
+**Demo video:** (https://www.loom.com/share/c99823341b564b729feaebfd7631adb0)
 (deployed on AWS Amplify; data refreshed every 15 minutes — see Architecture)
 
 ## What it does
@@ -78,9 +78,6 @@ No manual re-uploads; the timestamp on the board is the last pull.
 - [x] Public hosting — AWS Amplify manual deploy,
   https://longtail-scout-sol.amplify.app/
 - [x] 15-minute auto-refresh — Lambda + EventBridge → S3 → Amplify
-- [ ] Demo video (≤ 3 min)
-- [ ] Superteam Earn submission (by Dec 15, 23:59 UTC)
-
 ## Honest limits
 
 Grades use only what CoinGecko onchain data supports. Holder concentration,
