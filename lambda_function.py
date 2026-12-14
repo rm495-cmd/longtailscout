@@ -1,7 +1,7 @@
 """
 LongTail Scout — Lambda refresher.
 
-Runs hourly via EventBridge: pulls new + trending Solana pools from the
+Runs every 15 minutes via EventBridge: pulls new + trending Solana pools from the
 CoinGecko onchain API (GeckoTerminal), scores them with the same
 deterministic scorecard as fetch_score.py, and writes data.json to S3.
 The dashboard on Amplify reads that S3 object, so the board stays current
@@ -11,13 +11,17 @@ Env vars:
   BUCKET  — S3 bucket that holds data.json (required)
   KEY     — object key, default "data.json"
   COINGECKO_API_KEY — optional; sent as x-cg-demo-api-key when set
-"""
-import boto3
+  MIN_POOLS — refuse to publish a board with fewer pools than this, default 40
 
+Safety: if any API page still fails after a retry, or the board has fewer than
+MIN_POOLS pools, the run raises instead of uploading, so the last good
+data.json stays live and the failure shows in the Lambda's Errors metric.
+"""
 import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
@@ -31,10 +35,27 @@ if API_KEY:
     HEADERS["x-cg-demo-api-key"] = API_KEY
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+MIN_POOLS = int(os.environ.get("MIN_POOLS", "40"))
+
+
+class RefreshError(Exception):
+    """The fetched data is incomplete; the existing data.json is kept."""
+
+
+def fetch(url, retries=1, backoff=5.0):
+    """GET JSON; retry once on rate limits, server errors and network errors."""
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=10) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if attempt >= retries or not (e.code == 429 or e.code >= 500):
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt >= retries:
+                raise
+        time.sleep(backoff)
 
 
 def fnum(x, default=0.0):
@@ -50,9 +71,14 @@ def score_pool(p, now):
     a = p["attributes"]
     reserve = fnum(a.get("reserve_in_usd"))
     vol24 = fnum(a.get("volume_usd", {}).get("h24"))
-    mcap = fnum(a.get("market_cap_usd")) or fnum(a.get("fdv_usd"))
     fdv = fnum(a.get("fdv_usd"))
-    chg24 = fnum(a.get("price_change_percentage", {}).get("h24"))
+    true_mcap = fnum(a.get("market_cap_usd"))
+    # Many new tokens report no market cap; size volume against FDV instead, and say so
+    mcap = true_mcap or fdv
+    mcap_is_fdv = not true_mcap and bool(fdv)
+    # None when the API reports no 24h change: unknown, not "flat"
+    chg24_raw = (a.get("price_change_percentage") or {}).get("h24")
+    chg24 = fnum(chg24_raw, default=None) if chg24_raw not in (None, "") else None
     tx = a.get("transactions", {}).get("h24", {}) or {}
     buys = int(tx.get("buys", 0) or 0)
     sells = int(tx.get("sells", 0) or 0)
@@ -162,7 +188,9 @@ def score_pool(p, now):
     factors.append(("age", "Pool age", a_pts, 15, note, kind))
 
     # 6) Momentum sanity — orderly moves score, blow-offs and collapses don't
-    if -20 <= chg24 <= 50:
+    if chg24 is None:
+        m_pts, note, kind = 3, "24h price change not reported", "risk"
+    elif -20 <= chg24 <= 50:
         m_pts, note, kind = 10, f"Orderly 24h move ({chg24:+.0f}%)", "pro"
     elif 50 < chg24 <= 150:
         m_pts, note, kind = 7, f"Strong 24h run ({chg24:+.0f}%) — hot but not parabolic", "neutral"
@@ -188,9 +216,9 @@ def score_pool(p, now):
         caps.append((49, f"Liquidity under $25K (${reserve:,.0f}) — capped at D"))
     if age_h is not None and age_h < 1:
         caps.append((64, "Under 1 hour old — unproven, capped at C"))
-    if chg24 > 1000:
+    if chg24 is not None and chg24 > 1000:
         caps.append((64, f"Up {chg24:+.0f}% in 24h — parabolic, capped at C"))
-    if tot >= 10 and sellers >= 3 * max(buyers, 1) and chg24 < 0:
+    if tot >= 10 and sellers >= 3 * max(buyers, 1) and chg24 is not None and chg24 < 0:
         caps.append((49, "Sellers outnumber buyers 3-to-1 into a falling price — capped at D"))
 
     score = raw
@@ -224,11 +252,14 @@ def score_pool(p, now):
         "token_address": token_address,
         "dex": dex_id,
         "price_usd": fnum(a.get("base_token_price_usd")),
-        "change_h24": chg24,
+        # The page formats this as a number, so an unknown change is sent as 0;
+        # the scorecard above already treats it as unknown.
+        "change_h24": chg24 if chg24 is not None else 0.0,
         "change_h1": fnum(a.get("price_change_percentage", {}).get("h1")),
         "reserve_usd": reserve,
         "volume_h24": vol24,
         "mcap_usd": mcap or None,
+        "mcap_is_fdv": mcap_is_fdv,  # the page labels mcap_usd "FDV" when true
         "fdv_usd": fdv or None,
         "unique_traders_h24": traders,
         "buys_h24": buys,
@@ -254,6 +285,7 @@ def build_data():
     now = datetime.now(timezone.utc)
     pools = {}
     sources = {}
+    failed = []
     for kind in ("new_pools", "trending_pools"):
         for page in (1, 2):
             url = f"{BASE}/networks/{NETWORK}/{kind}?page={page}&include=base_token,dex"
@@ -261,6 +293,7 @@ def build_data():
                 d = fetch(url)
             except Exception as e:
                 print(f"fetch failed {kind} p{page}: {e}", file=sys.stderr)
+                failed.append(f"{kind} p{page}")
                 continue
             for p in d.get("data", []):
                 addr = p["attributes"].get("address")
@@ -270,6 +303,14 @@ def build_data():
                 sources.setdefault(addr, set()).add(
                     "new" if kind == "new_pools" else "trending")
             time.sleep(1.2)  # stay polite on the keyless tier
+
+    # Never replace a good board with a partial or empty one
+    if failed:
+        raise RefreshError(f"{len(failed)} of 4 API pages failed ({', '.join(failed)}); "
+                           f"kept the existing data.json")
+    if len(pools) < MIN_POOLS:
+        raise RefreshError(f"only {len(pools)} pools fetched (minimum {MIN_POOLS}); "
+                           f"kept the existing data.json")
 
     scored = []
     for addr, p in pools.items():
@@ -284,7 +325,7 @@ def build_data():
         "network": NETWORK,
         "pool_count": len(scored),
         "grade_distribution": dist,
-        "data_source": "CoinGecko onchain API (GeckoTerminal), keyless tier",
+        "data_source": "CoinGecko onchain API (GeckoTerminal)" + ("" if API_KEY else ", keyless tier"),
         "pools": scored,
     }
     print(f"built data: {len(scored)} pools, distribution {dist}")
@@ -301,7 +342,9 @@ if __name__ == "__main__":
 def lambda_handler(event, context):
     bucket = os.environ["BUCKET"]
     key = os.environ.get("KEY", "data.json")
-    data = build_data()
+    import boto3  # in the Lambda runtime; imported here so local runs don't need it
+
+    data = build_data()  # raises RefreshError rather than return a bad board
     boto3.client("s3").put_object(
         Bucket=bucket,
         Key=key,

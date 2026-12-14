@@ -4,191 +4,485 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LongTail Scout — Solana Token Grades</title>
+<meta name="description" content="Every new and trending Solana pool, graded A to F by a deterministic risk scorecard. Refreshed every 15 minutes.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* ---------- Tokens ---------- */
   :root{
-    --bg:#0b0e14; --panel:#12161f; --panel2:#171c28; --line:#232a3a;
-    --text:#e8ecf3; --muted:#8b94a7; --accent:#14f195;
-    --a:#14f195; --b:#7ddb6a; --c:#f5c542; --d:#f08c3a; --f:#ef4b5b;
+    /* dark (default) */
+    --bg:#0b0e14; --panel:#12161f; --panel2:#181d29; --line:#252c3c; --line-strong:#323b4f;
+    --text:#e8ecf3; --muted:#8b94a7; --accent:#14f195; --accent-ink:#0b0e14;
+    --up:#14f195; --down:#ff6b78;
+    --gA:#14f195; --gB:#8fdc5d; --gC:#f5c542; --gD:#f39144; --gF:#f2545f; --g-ink:#0b0e14;
+    --shadow:0 1px 0 rgba(0,0,0,.25);
+    --font-display:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    --font-body:"IBM Plex Sans", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --ease:cubic-bezier(.2,0,0,1); --t-quick:120ms; --t-std:220ms; --t-slow:420ms;
+    --radius-lg:16px; --radius-md:10px; --radius-sm:6px;
   }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f2f4f7; --panel:#ffffff; --panel2:#f3f5f8; --line:#dfe3ea; --line-strong:#c9cfda;
+      --text:#10141c; --muted:#596173; --accent:#08754a; --accent-ink:#ffffff;
+      --up:#08754a; --down:#b3261e;
+      --gA:#19c37d; --gB:#8ccf4d; --gC:#f2b818; --gD:#f08a3c; --gF:#ea4e5a; --g-ink:#10141c;
+      --shadow:0 1px 2px rgba(16,20,28,.06), 0 4px 14px rgba(16,20,28,.04);
+    }
+  }
+
+  /* ---------- Base ---------- */
   *{box-sizing:border-box}
-  html[data-theme="light"]{--bg:#f5f6f8;--panel:#ffffff;--panel2:#eef0f4;--line:#d9dde6;--text:#14181f;--muted:#5b6373}
-  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  .wrap{max-width:1060px;margin:0 auto;padding:20px 14px 60px}
-  header.top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between;margin-bottom:4px}
-  h1{font-size:26px;margin:0;letter-spacing:.2px}
-  h1 .tail{color:var(--accent)}
-  .sub{color:var(--muted);font-size:13px;margin:2px 0 14px}
-  .dist{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 16px}
-  .chip{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
-  .chip.on{border-color:var(--accent);color:var(--accent)}
-  .chip b{font-weight:700}
-  .controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-  .controls input[type=search]{flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 12px;font-size:14px}
-  .controls select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px;font-size:14px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
-  .cardhead{display:flex;gap:12px;align-items:flex-start}
-  .badge{flex:0 0 auto;width:52px;height:52px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0b0e14}
-  .badge .g{font-size:24px;font-weight:800;line-height:1}
-  .badge .s{font-size:11px;font-weight:700;opacity:.75}
-  .gA{background:var(--a)} .gB{background:var(--b)} .gC{background:var(--c)} .gD{background:var(--d)} .gF{background:var(--f)}
-  .tname{font-weight:700;font-size:16px;word-break:break-word}
-  .tmeta{color:var(--muted);font-size:12px}
-  .price{margin-left:auto;text-align:right}
-  .price .p{font-weight:700}
-  .chg.up{color:var(--a)} .chg.down{color:var(--f)}
-  .stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:12px 0 8px}
-  .stat{background:var(--panel2);border-radius:8px;padding:6px 8px}
-  .stat .k{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.4px}
-  .stat .v{font-weight:600;font-size:13px}
-  .flowbar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:8px 0 4px;background:var(--panel2)}
-  .flowbar .buy{background:var(--a)} .flowbar .sell{background:var(--f)}
-  .flowlbl{color:var(--muted);font-size:12px;display:flex;justify-content:space-between}
-  .scorebar{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden;margin:10px 0}
-  .scorebar div{height:100%;background:var(--accent)}
-  .reasons{font-size:13px;margin:8px 0 0;padding:0;list-style:none}
-  .reasons li{margin:4px 0;padding-left:16px;position:relative}
-  .reasons li::before{position:absolute;left:0;top:0}
-  .reasons li.pro::before{content:"+";color:var(--a);font-weight:800}
-  .reasons li.risk::before{content:"!";color:var(--f);font-weight:800}
-  .factors{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
-  .factors.open{display:block}
-  .frow{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;padding:3px 0;color:var(--muted)}
-  .frow b{color:var(--text);white-space:nowrap}
-  .links{display:flex;gap:10px;margin-top:10px;font-size:13px}
-  a{color:var(--accent);text-decoration:none}
-  button.linklike{background:none;border:none;color:var(--accent);cursor:pointer;font-size:13px;padding:0}
-  .src{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--muted)}
-  footer{margin-top:26px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px}
-  .empty{color:var(--muted);text-align:center;padding:30px 0}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--font-body);font-variant-numeric:tabular-nums}
+  a{color:var(--accent);text-decoration:none;text-underline-offset:3px}
+  a:hover{text-decoration:underline}
+  button{font:inherit;color:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--radius-sm)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ---------- Header ---------- */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 8px}
+  .brand{display:flex;align-items:center;gap:10px;font:800 22px/1 var(--font-display);letter-spacing:-.01em}
+  .brand-mark{width:30px;height:30px;border-radius:8px;background:var(--gA);color:var(--g-ink);display:grid;place-items:center;font-size:17px}
+  .status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+  .dot.live{background:var(--up);box-shadow:0 0 0 4px color-mix(in srgb, var(--up) 18%, transparent)}
+  .dot.stale{background:var(--gC)}
+
+  /* ---------- Hero: the grade spread ---------- */
+  .hero{padding:34px 0 26px}
+  .headline{font:700 clamp(30px, 4.6vw, 54px)/1.04 var(--font-display);letter-spacing:-.025em;margin:0;max-width:18ch}
+  .headline .n{color:var(--gF)}
+  @media (prefers-color-scheme: light){ .headline .n{color:#c8323f} }
+  .lede{color:var(--muted);font-size:17px;max-width:62ch;margin:14px 0 26px}
+
+  .spread{display:flex;gap:4px;height:64px}
+  .seg{position:relative;flex:var(--w) 1 0;min-width:46px;border:0;border-radius:var(--radius-md);background:var(--c);color:var(--g-ink);
+       cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 12px;text-align:left;
+       transform-origin:left center;transition:filter var(--t-quick) var(--ease), opacity var(--t-std) var(--ease), transform var(--t-std) var(--ease)}
+  .seg:hover{filter:brightness(1.06)}
+  .seg .l{font:800 22px/1 var(--font-display)}
+  .seg .c{font-size:13px;font-weight:600;opacity:.8;margin-top:3px}
+  .spread.filtered .seg:not([aria-pressed="true"]){opacity:.32}
+  .seg[aria-pressed="true"]{box-shadow:0 0 0 2px var(--bg), 0 0 0 4px var(--c)}
+  .spread-legend{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-top:10px}
+  .spread.loading .seg{background:var(--panel2);cursor:default}
+
+  /* ---------- Toolbar ---------- */
+  .toolbar{position:sticky;top:0;z-index:5;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(10px);
+           -webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color var(--t-std) var(--ease)}
+  .toolbar.stuck{border-bottom-color:var(--line)}
+  .toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 0}
+  .search{flex:1 1 260px;position:relative}
+  .search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+  .search input{width:100%;height:42px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:var(--radius-md);
+                padding:0 12px 0 38px;font:inherit;font-size:15px}
+  .search input::placeholder{color:var(--muted)}
+  .segmented{display:inline-flex;background:var(--panel2);border:1px solid var(--line);border-radius:var(--radius-md);padding:3px}
+  .segmented button{border:0;background:none;height:34px;padding:0 14px;border-radius:7px;color:var(--muted);font-size:14px;font-weight:500;cursor:pointer;
+                    transition:background var(--t-quick) var(--ease), color var(--t-quick) var(--ease)}
+  .segmented button[aria-pressed="true"]{background:var(--panel);color:var(--text);box-shadow:var(--shadow)}
+  .select{height:42px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:var(--radius-md);padding:0 10px;font:inherit;font-size:14px}
+  .resultline{display:flex;gap:12px;align-items:baseline;color:var(--muted);font-size:14px;padding:4px 0 14px}
+  .linkbtn{border:0;background:none;padding:0;color:var(--accent);cursor:pointer;font-size:14px}
+  .linkbtn:hover{text-decoration:underline}
+
+  /* ---------- Notice ---------- */
+  .notice{display:none;gap:10px;align-items:flex-start;border:1px solid color-mix(in srgb, var(--gC) 55%, var(--line));
+          background:color-mix(in srgb, var(--gC) 10%, var(--panel));border-radius:var(--radius-md);padding:10px 14px;font-size:14px;margin:0 0 18px}
+  .notice.show{display:flex}
+
+  /* ---------- Cards ---------- */
+  /* align-items:start so opening one scorecard doesn't stretch its neighbours */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(min(100%, 360px), 1fr));gap:16px;padding-bottom:10px;align-items:start}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);
+        display:flex;flex-direction:column;overflow:hidden}
+  .card-body{padding:16px 16px 14px;display:flex;flex-direction:column;gap:14px;flex:1}
+  .head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center}
+  .grade{width:58px;height:58px;border-radius:12px;background:var(--c);color:var(--g-ink);display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .grade .l{font:800 28px/1 var(--font-display)}
+  .grade .s{font-size:11.5px;font-weight:600;opacity:.75;margin-top:2px}
+  .who{min-width:0}
+  .sym{font:700 19px/1.15 var(--font-display);letter-spacing:-.01em;overflow-wrap:anywhere}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .tag{font-size:12px;line-height:1;padding:4px 7px;border-radius:999px;background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+  .tag.trend{color:var(--text)}
+  .px{text-align:right}
+  .px .p{font-weight:600;font-size:16px}
+  .px .chg{font-size:14px;font-weight:600}
+  .up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--muted)}
+
+  .stats{display:grid;grid-template-columns:repeat(3, 1fr);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden}
+  .stat{padding:9px 11px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stat:nth-child(3n){border-right:0}
+  .stat:nth-last-child(-n+3){border-bottom:0}
+  .stat .k{color:var(--muted);font-size:12.5px}
+  .stat .v{font-weight:600;font-size:15px}
+
+  .flow{display:flex;flex-direction:column;gap:6px}
+  .flowbar{display:flex;height:6px;border-radius:3px;overflow:hidden;background:var(--panel2);gap:2px}
+  .flowbar .b{background:var(--up)} .flowbar .s{background:var(--down)}
+  .flowlbl{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+
+  .reasons{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px}
+  .reasons li{display:grid;grid-template-columns:18px 1fr;gap:6px;align-items:start}
+  .reasons li::before{font-weight:800;text-align:center;line-height:1.55}
+  .reasons li.pro::before{content:"+";color:var(--up)}
+  .reasons li.risk::before{content:"!";color:var(--down)}
+
+  .card-foot{display:flex;align-items:center;gap:16px;padding:10px 16px;border-top:1px solid var(--line);font-size:14px;background:var(--panel2)}
+  .card-foot .spacer{flex:1}
+  .toggle{display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:0;cursor:pointer;color:var(--text);font-weight:500}
+  .toggle svg{transition:transform var(--t-std) var(--ease)}
+  .toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+
+  /* scorecard: animates open with grid rows */
+  .fx{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--t-std) var(--ease)}
+  .fx.open{grid-template-rows:1fr}
+  .fx > div{overflow:hidden}
+  .fx-inner{padding:12px 16px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+  .frow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:13.5px}
+  .frow .lab{font-weight:600}
+  .frow .pts{color:var(--muted);font-weight:600}
+  .frow .note{grid-column:1 / -1;color:var(--muted);font-size:13px}
+  .frow .bar{grid-column:1 / -1;height:4px;border-radius:2px;background:var(--panel2);overflow:hidden}
+  .frow .bar i{display:block;height:100%;background:var(--c)}
+  .gate{font-size:13px;color:var(--down);font-weight:500}
+
+  .empty{text-align:center;padding:56px 0;color:var(--muted)}
+  .empty b{display:block;color:var(--text);font:700 20px/1.3 var(--font-display);margin-bottom:6px}
+
+  /* skeleton while loading */
+  .sk{background:linear-gradient(90deg, var(--panel2) 0%, var(--line) 50%, var(--panel2) 100%);background-size:200% 100%;
+      animation:sk 1.4s ease-in-out infinite;border-radius:var(--radius-md)}
+  @keyframes sk{from{background-position:100% 0}to{background-position:-100% 0}}
+
+  /* ---------- Method ---------- */
+  .method{margin-top:44px;padding:30px 0 8px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+  .method h2{font:700 26px/1.15 var(--font-display);letter-spacing:-.015em;margin:0 0 10px}
+  .method h3{font:700 16px/1.3 var(--font-display);margin:22px 0 8px}
+  .method p{color:var(--muted);margin:0 0 10px;max-width:60ch}
+  .weights{display:flex;flex-direction:column;gap:9px}
+  .w{display:grid;grid-template-columns:150px 1fr 36px;gap:12px;align-items:center;font-size:14px}
+  .w .track{height:10px;border-radius:5px;background:var(--panel2);overflow:hidden}
+  .w .track i{display:block;height:100%;background:var(--accent);border-radius:5px}
+  .w .n{text-align:right;font-weight:600}
+  .bands{display:flex;gap:6px;flex-wrap:wrap}
+  .band{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 4px;font-size:13.5px;background:var(--panel)}
+  .band b{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--g-ink);font:800 13px/1 var(--font-display)}
+  .gates{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+  .gates li{margin:4px 0}
+  footer{color:var(--muted);font-size:13.5px;padding:26px 0 48px}
+  footer p{margin:4px 0;max-width:80ch}
+
+  /* ---------- Load moment: the spread grows in once ---------- */
+  .spread.reveal .seg{animation:grow var(--t-slow) var(--ease) both;animation-delay:calc(var(--i) * 45ms)}
+  @keyframes grow{from{transform:scaleX(.2);opacity:0}to{transform:none;opacity:1}}
+
+  /* ---------- Small screens ---------- */
+  @media (max-width: 720px){
+    .wrap{padding:0 14px}
+    .hero{padding:20px 0 18px}
+    .lede{font-size:15.5px;margin:10px 0 18px}
+    .spread{height:54px;gap:3px}
+    .seg{min-width:38px;padding:0 8px}
+    .seg .l{font-size:18px}
+    .seg .c{font-size:12px}
+    .segmented{flex:1 1 auto}
+    .segmented button{flex:1;padding:0 8px}
+    .select{flex:1 1 auto}
+    .method{grid-template-columns:1fr;gap:10px}
+    .w{grid-template-columns:120px 1fr 30px}
+    .status .src{display:none}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:1ms !important;animation-delay:0ms !important;transition-duration:1ms !important}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <h1>LongTail <span class="tail">Scout</span></h1>
-    <div class="tmeta" id="stamp">loading…</div>
+    <div class="brand"><span class="brand-mark" aria-hidden="true">L</span>LongTail Scout</div>
+    <div class="status" id="status" aria-live="polite"><span class="dot" id="dot"></span><span id="stamp">Loading pools</span></div>
   </header>
-  <p class="sub">Every new &amp; trending Solana pool, graded A–F by a deterministic scorecard — liquidity, volume health, trader breadth, buy/sell balance, pool age, and momentum sanity. Hard gates cap grades when an exit is theoretical. Grades are a risk screen, not financial advice.</p>
 
-  <div class="dist" id="dist"></div>
+  <section class="hero" aria-labelledby="headline">
+    <h1 class="headline" id="headline">Grading every new Solana pool</h1>
+    <p class="lede">Every new and trending Solana pool, graded A to F on liquidity, volume, trader breadth, buy/sell balance, pool age and momentum. Most new pools go to zero, so the F pile is the point. A risk screen, not financial advice.</p>
+    <div class="spread loading" id="spread" role="group" aria-label="Filter by grade">
+      <span class="seg sk" style="--w:1"></span><span class="seg sk" style="--w:3"></span><span class="seg sk" style="--w:1"></span><span class="seg sk" style="--w:1"></span><span class="seg sk" style="--w:4"></span>
+    </div>
+    <div class="spread-legend"><span>Best grade</span><span id="spread-hint">Tap a grade to filter</span><span>Worst grade</span></div>
+  </section>
+</div>
 
-  <div class="controls">
-    <input type="search" id="q" placeholder="Search token or pool…">
-    <select id="srcSel">
-      <option value="all">New + Trending</option>
-      <option value="new">New pools only</option>
-      <option value="trending">Trending only</option>
-    </select>
-    <select id="sortSel">
-      <option value="score">Sort: Score</option>
-      <option value="volume">Sort: 24h volume</option>
-      <option value="liquidity">Sort: Liquidity</option>
-      <option value="newest">Sort: Newest</option>
-      <option value="mcap">Sort: Market cap</option>
-    </select>
+<div class="toolbar" id="toolbar">
+  <div class="wrap toolbar-row">
+    <label class="search">
+      <span class="sr-only">Search by token name, token address or pool address</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="Search token, token address or pool" autocomplete="off">
+    </label>
+    <div class="segmented" id="srcSeg" role="group" aria-label="Pool source">
+      <button type="button" data-src="all" aria-pressed="true">All</button>
+      <button type="button" data-src="new" aria-pressed="false">New</button>
+      <button type="button" data-src="trending" aria-pressed="false">Trending</button>
+    </div>
+    <label><span class="sr-only">Sort order</span>
+      <select class="select" id="sortSel">
+        <option value="score">Best score first</option>
+        <option value="volume">Highest 24h volume</option>
+        <option value="liquidity">Deepest liquidity</option>
+        <option value="newest">Newest pools</option>
+        <option value="mcap">Largest market cap</option>
+      </select>
+    </label>
   </div>
+</div>
 
-  <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" style="display:none">No pools match those filters.</div>
+<main class="wrap">
+  <div class="notice" id="notice" role="status"></div>
+  <div class="resultline"><span id="count"></span><button type="button" class="linkbtn" id="clear" hidden>Clear filters</button></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <div class="empty" id="empty" hidden><b>No pools match</b>Try a different search, or <button type="button" class="linkbtn" id="clear2">clear the filters</button>.</div>
+
+  <section class="method" aria-labelledby="how">
+    <div>
+      <h2 id="how">How the grade works</h2>
+      <p>Six factors add up to 100 points. The same inputs always give the same grade, so you can check every number on a card's scorecard.</p>
+      <div class="weights" id="weights"></div>
+      <h3>Grade bands</h3>
+      <div class="bands" id="bands"></div>
+    </div>
+    <div>
+      <h3 style="margin-top:4px">Hard limits</h3>
+      <p>Some facts cap the grade however well everything else scores, because the exit is what matters.</p>
+      <ul class="gates">
+        <li>Liquidity under $5K: graded F</li>
+        <li>Liquidity under $25K: D at best</li>
+        <li>Pool under 1 hour old, or up more than 1,000% in 24h: C at best</li>
+        <li>Sellers outnumber buyers 3 to 1 while the price falls: D at best</li>
+      </ul>
+      <h3>Where the data comes from</h3>
+      <p>Pools come from the CoinGecko onchain API (GeckoTerminal), refreshed every 15 minutes. Built for the Long Tail hackathon (CoinGecko API × Superteam).</p>
+    </div>
+  </section>
 
   <footer>
-    <p><b>How the grade works.</b> Six factors add to 100: Liquidity 25, Volume health 15, Trader breadth 15, Buy/sell balance 15, Pool age 15, Momentum sanity 10. Gates: liquidity under $5K caps at F; under $25K caps at D; under 1 hour old or +1000% in 24h caps at C; sellers 3-to-1 into a falling price caps at D. A ≥ 80 · B 65–79 · C 50–64 · D 35–49 · F &lt; 35.</p>
-    <p>Data: CoinGecko onchain API (GeckoTerminal). Built for the Long Tail hackathon (CoinGecko API × Superteam). Not financial advice — most new pools go to zero; the F pile is the point.</p>
+    <p>Not financial advice. Grades describe risk from public on-chain data and can change quickly.</p>
   </footer>
-</div>
+</main>
 
 <script>
 const $ = s => document.querySelector(s);
-let DATA = null, gradeFilter = "ALL";
+let DATA = null, gradeFilter = "ALL", srcFilter = "all";
 
-const fmt$ = v => v == null ? "—" : (v >= 1e9 ? "$"+(v/1e9).toFixed(2)+"B" : v >= 1e6 ? "$"+(v/1e6).toFixed(2)+"M" : v >= 1e3 ? "$"+(v/1e3).toFixed(1)+"K" : "$"+v.toFixed(0));
-const fmtPrice = v => v == null ? "—" : (v >= 1 ? "$"+v.toFixed(4) : v >= 0.01 ? "$"+v.toFixed(5) : "$"+v.toExponential(2));
-const fmtAge = h => h == null ? "age n/a" : h < 1 ? Math.round(h*60)+"m old" : h < 48 ? h.toFixed(1)+"h old" : (h/24).toFixed(1)+"d old";
+const DATA_URL = "https://longtail-scout-data.s3.us-east-2.amazonaws.com/data.json";
+const FALLBACK_URL = "data.json";     // copy bundled with the site, used if S3 can't be reached
+const STALE_AFTER_H = 1;              // the Lambda refreshes every 15 minutes
+const GRADES = ["A","B","C","D","F"];
+const GCOLOR = g => `var(--g${GRADES.includes(g) ? g : "F"})`;
+const FACTORS = [["Liquidity",25],["Volume health",15],["Trader breadth",15],["Buy/sell balance",15],["Pool age",15],["Momentum",10]];
+const BANDS = [["A","80 and up"],["B","65 to 79"],["C","50 to 64"],["D","35 to 49"],["F","under 35"]];
+
+const num = v => (typeof v === "number" && isFinite(v)) ? v : null;
+const fmt$ = v => (v = num(v)) == null ? "—" : (v >= 1e9 ? "$"+(v/1e9).toFixed(2)+"B" : v >= 1e6 ? "$"+(v/1e6).toFixed(2)+"M" : v >= 1e3 ? "$"+(v/1e3).toFixed(1)+"K" : "$"+v.toFixed(0));
+const fmtPrice = v => (v = num(v)) == null || v === 0 ? "—" : (v >= 1 ? "$"+v.toFixed(4) : v >= 0.01 ? "$"+v.toFixed(5) : "$"+v.toExponential(2));
+const fmtAge = h => (h = num(h)) == null ? "Age unknown" : h < 1 ? Math.round(h*60)+" min old" : h < 48 ? h.toFixed(h < 10 ? 1 : 0)+" h old" : Math.round(h/24)+" days old";
+const fmtInt = v => (v = num(v)) == null ? "—" : v.toLocaleString();
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Only link to the hosts we expect; anything else (e.g. javascript:) becomes no link
+const safeUrl = (u, prefix) => typeof u === "string" && u.startsWith(prefix) ? esc(u) : null;
+const ago = t => { const m = Math.round((Date.now() - t) / 6e4); return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 48*60 ? `${Math.round(m/60)} h ago` : `${Math.round(m/1440)} days ago`; };
+const chevron = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
 
-function renderDist(){
-  const d = DATA.grade_distribution, total = DATA.pool_count;
-  const chips = [["ALL", total], ["A", d.A], ["B", d.B], ["C", d.C], ["D", d.D], ["F", d.F]];
-  $("#dist").innerHTML = chips.map(([g,n]) =>
-    `<button class="chip ${gradeFilter===g?"on":""}" data-g="${g}"><b>${g}</b> · ${n}</button>`).join("");
-  document.querySelectorAll(".chip").forEach(c => c.onclick = () => { gradeFilter = c.dataset.g; render(); });
+/* ---------- Static method section ---------- */
+$("#weights").innerHTML = FACTORS.map(([l, w]) =>
+  `<div class="w"><span>${l}</span><span class="track"><i style="width:${w*4}%"></i></span><span class="n">${w}</span></div>`).join("");
+$("#bands").innerHTML = BANDS.map(([g, r]) => `<span class="band" style="--c:${GCOLOR(g)}"><b>${g}</b>${r}</span>`).join("");
+
+/* ---------- Hero: headline + grade spread ---------- */
+function renderHero(firstTime){
+  const d = DATA.grade_distribution, total = num(DATA.pool_count) ?? DATA.pools.length, f = num(d.F) ?? 0;
+  $("#headline").innerHTML = f > 0
+    ? `<span class="n">${fmtInt(f)}</span> of ${fmtInt(total)} pools grade F right now`
+    : `${fmtInt(total)} pools graded, and none are F right now`;
+  const sp = $("#spread");
+  sp.classList.remove("loading");
+  sp.classList.toggle("filtered", gradeFilter !== "ALL");
+  sp.innerHTML = GRADES.map((g, i) => {
+    const n = num(d[g]) ?? 0, on = gradeFilter === g;
+    return `<button type="button" class="seg" data-g="${g}" aria-pressed="${on}" style="--w:${Math.max(n, 0.0001)};--c:${GCOLOR(g)};--i:${i}"
+      aria-label="${g}: ${n} pools${on ? ", showing only these" : ""}"><span class="l">${g}</span><span class="c">${fmtInt(n)}</span></button>`;
+  }).join("");
+  if (firstTime) { sp.classList.add("reveal"); setTimeout(() => sp.classList.remove("reveal"), 900); }
+  $("#spread-hint").textContent = gradeFilter === "ALL" ? "Tap a grade to filter" : `Showing grade ${gradeFilter}. Tap it again to show all`;
 }
 
+/* ---------- Filtering ---------- */
 function filtered(){
-  const q = $("#q").value.trim().toLowerCase();
-  const src = $("#srcSel").value, sort = $("#sortSel").value;
+  const q = $("#q").value.trim().toLowerCase(), sort = $("#sortSel").value;
   let rows = DATA.pools.filter(p =>
     (gradeFilter === "ALL" || p.grade === gradeFilter) &&
-    (src === "all" || p.sources.includes(src)) &&
-    (!q || p.name.toLowerCase().includes(q) || (p.token_address||"").toLowerCase().includes(q))
+    (srcFilter === "all" || (p.sources || []).includes(srcFilter)) &&
+    (!q || [p.name, p.symbol, p.token_address, p.pool_address].some(s => String(s || "").toLowerCase().includes(q)))
   );
-  const key = {score: p => -p.score, volume: p => -p.volume_h24, liquidity: p => -p.reserve_usd,
-               newest: p => (p.age_hours ?? 1e12), mcap: p => -(p.mcap_usd || 0)}[sort];
+  const key = {score: p => -(num(p.score) ?? 0), volume: p => -(num(p.volume_h24) ?? 0), liquidity: p => -(num(p.reserve_usd) ?? 0),
+               newest: p => (num(p.age_hours) ?? 1e12), mcap: p => -(num(p.mcap_usd) ?? 0)}[sort];
   return rows.sort((a,b) => key(a) - key(b));
 }
 
-function card(p){
-  const tot = p.buyers_h24 + p.sellers_h24;
-  const buyPct = tot > 0 ? Math.round(100 * p.buyers_h24 / tot) : 50;
-  const chgCls = p.change_h24 >= 0 ? "up" : "down";
-  const srcTags = p.sources.map(s => `<span class="src">${s}</span>`).join(" ");
+/* ---------- Card ---------- */
+function card(p, i){
+  const buyers = num(p.buyers_h24) ?? 0, sellers = num(p.sellers_h24) ?? 0, tot = buyers + sellers;
+  const buyPct = tot > 0 ? Math.round(100 * buyers / tot) : 50;
+  const chg = num(p.change_h24);
+  const grade = GRADES.includes(p.grade) ? p.grade : "F";
+  const score = Math.max(0, Math.min(100, Math.round(num(p.score) ?? 0)));
+  const raw = num(p.raw_score);
+  const tags = [esc(p.dex || "solana"), fmtAge(p.age_hours)].map(t => `<span class="tag">${t}</span>`)
+    .concat((p.sources || []).map(s => `<span class="tag${s === "trending" ? " trend" : ""}">${esc(s === "trending" ? "Trending" : s === "new" ? "New pool" : s)}</span>`)).join("");
   const reasons = [
-    ...p.pros.map(t => `<li class="pro">${esc(t)}</li>`),
-    ...p.risks.map(t => `<li class="risk">${esc(t)}</li>`)
+    ...(p.pros || []).map(t => `<li class="pro">${esc(t)}</li>`),
+    ...(p.risks || []).map(t => `<li class="risk">${esc(t)}</li>`)
   ].join("");
-  const factors = p.factors.map(f =>
-    `<div class="frow"><span>${esc(f.label)} — ${esc(f.note)}</span><b>${f.points}/${f.max}</b></div>`).join("");
-  return `<div class="card">
-    <div class="cardhead">
-      <div class="badge g${p.grade}"><span class="g">${p.grade}</span><span class="s">${p.score}/100</span></div>
-      <div>
-        <div class="tname">${esc(p.symbol)}</div>
-        <div class="tmeta">${esc(p.dex || "solana")} · ${fmtAge(p.age_hours)} ${srcTags}</div>
+  const factors = (p.factors || []).map(f => {
+    const pts = num(f.points) ?? 0, max = num(f.max) || 1, ratio = Math.max(0, Math.min(1, pts / max));
+    const c = ratio >= .7 ? "var(--gA)" : ratio >= .4 ? "var(--gC)" : "var(--gF)";
+    return `<div class="frow"><span class="lab">${esc(f.label)}</span><span class="pts">${fmtInt(pts)} / ${fmtInt(max)}</span>
+      <span class="bar"><i style="width:${Math.round(ratio*100)}%;--c:${c}"></i></span><span class="note">${esc(f.note)}</span></div>`;
+  }).join("");
+  const capped = raw != null && raw > score ? `<div class="gate">Capped from ${raw} to ${score} by a hard limit</div>` : "";
+  const chart = safeUrl(p.geckoterminal_url, "https://www.geckoterminal.com/");
+  const fxId = `fx-${i}`;
+  return `<article class="card">
+    <div class="card-body">
+      <div class="head">
+        <div class="grade" style="--c:${GCOLOR(grade)}" aria-label="Grade ${grade}, score ${score} of 100"><span class="l">${grade}</span><span class="s">${score}</span></div>
+        <div class="who"><div class="sym">${esc(p.symbol)}</div><div class="tags">${tags}</div></div>
+        <div class="px"><div class="p">${fmtPrice(p.price_usd)}</div>
+          <div class="chg ${chg == null ? "flat" : chg >= 0 ? "up" : "down"}">${chg == null ? "—" : (chg >= 0 ? "+" : "") + chg.toFixed(1) + "%"}<span class="sr-only"> in 24 hours</span></div></div>
       </div>
-      <div class="price">
-        <div class="p">${fmtPrice(p.price_usd)}</div>
-        <div class="chg ${chgCls}">${p.change_h24 >= 0 ? "+" : ""}${p.change_h24.toFixed(1)}% 24h</div>
+      <div class="stats">
+        <div class="stat"><div class="k">Liquidity</div><div class="v">${fmt$(p.reserve_usd)}</div></div>
+        <div class="stat"><div class="k">24h volume</div><div class="v">${fmt$(p.volume_h24)}</div></div>
+        <div class="stat"><div class="k" title="${p.mcap_is_fdv ? "No market cap reported, so this is the fully diluted value" : ""}">${p.mcap_is_fdv ? "FDV" : "Market cap"}</div><div class="v">${fmt$(p.mcap_usd)}</div></div>
+        <div class="stat"><div class="k">Traders</div><div class="v">${fmtInt(p.unique_traders_h24)}</div></div>
+        <div class="stat"><div class="k">Buys</div><div class="v">${fmtInt(p.buys_h24)}</div></div>
+        <div class="stat"><div class="k">Sells</div><div class="v">${fmtInt(p.sells_h24)}</div></div>
       </div>
+      <div class="flow">
+        <div class="flowbar" role="img" aria-label="${buyPct}% buyers, ${100-buyPct}% sellers in 24 hours"><span class="b" style="width:${buyPct}%"></span><span class="s" style="width:${100-buyPct}%"></span></div>
+        <div class="flowlbl"><span>${buyPct}% buyers</span><span>${100-buyPct}% sellers</span></div>
+      </div>
+      ${reasons ? `<ul class="reasons">${reasons}</ul>` : ""}
     </div>
-    <div class="stats">
-      <div class="stat"><div class="k">Liquidity</div><div class="v">${fmt$(p.reserve_usd)}</div></div>
-      <div class="stat"><div class="k">Volume 24h</div><div class="v">${fmt$(p.volume_h24)}</div></div>
-      <div class="stat"><div class="k">Mkt cap</div><div class="v">${fmt$(p.mcap_usd)}</div></div>
-      <div class="stat"><div class="k">Traders 24h</div><div class="v">${p.unique_traders_h24.toLocaleString()}</div></div>
-      <div class="stat"><div class="k">Buys</div><div class="v">${p.buys_h24.toLocaleString()}</div></div>
-      <div class="stat"><div class="k">Sells</div><div class="v">${p.sells_h24.toLocaleString()}</div></div>
+    <div class="fx" id="${fxId}"><div><div class="fx-inner">${capped}${factors}</div></div></div>
+    <div class="card-foot">
+      <button type="button" class="toggle" data-fx="${fxId}" aria-expanded="false" aria-controls="${fxId}">Scorecard ${chevron}</button>
+      <span class="spacer"></span>
+      ${chart ? `<a href="${chart}" target="_blank" rel="noopener">Chart</a>` : ""}
+      ${p.token_address ? `<a href="https://solscan.io/token/${encodeURIComponent(p.token_address)}" target="_blank" rel="noopener">Token</a>` : ""}
     </div>
-    <div class="flowbar"><div class="buy" style="width:${buyPct}%"></div><div class="sell" style="width:${100-buyPct}%"></div></div>
-    <div class="flowlbl"><span>${buyPct}% buyers</span><span>${100-buyPct}% sellers</span></div>
-    <div class="scorebar"><div style="width:${p.score}%"></div></div>
-    <ul class="reasons">${reasons}</ul>
-    <div class="factors" id="fx-${p.pool_address}">${factors}</div>
-    <div class="links">
-      <button class="linklike" onclick="document.getElementById('fx-${p.pool_address}').classList.toggle('open')">Scorecard</button>
-      <a href="${p.geckoterminal_url}" target="_blank" rel="noopener">Chart ↗</a>
-      <a href="https://solscan.io/token/${esc(p.token_address)}" target="_blank" rel="noopener">Token ↗</a>
-    </div>
-  </div>`;
+  </article>`;
 }
 
-function render(){
-  renderDist();
+/* ---------- Render ---------- */
+function render(firstTime){
+  renderHero(firstTime === true);
   const rows = filtered();
   $("#grid").innerHTML = rows.map(card).join("");
-  $("#empty").style.display = rows.length ? "none" : "block";
+  $("#empty").hidden = rows.length > 0;
+  const any = gradeFilter !== "ALL" || srcFilter !== "all" || $("#q").value.trim();
+  const what = `${gradeFilter === "ALL" ? "" : `grade ${gradeFilter} `}${srcFilter === "all" ? "" : srcFilter === "new" ? "new " : "trending "}pool${rows.length === 1 ? "" : "s"}`;
+  $("#count").textContent = any ? `Showing ${rows.length} ${what}` : `Showing all ${rows.length} pools`;
+  $("#clear").hidden = !any;
 }
 
-fetch("https://longtail-scout-data.s3.us-east-2.amazonaws.com/data.json").then(r => r.json()).then(d => {
-  DATA = d;
-  const t = new Date(d.generated_at);
-  $("#stamp").textContent = `${d.pool_count} pools · updated ${t.toLocaleString()} · ${d.data_source}`;
+function clearFilters(){
+  gradeFilter = "ALL"; srcFilter = "all"; $("#q").value = "";
+  document.querySelectorAll("#srcSeg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === "all"));
   render();
-}).catch(() => { $("#stamp").textContent = "Could not load data.json — run fetch_score.py first."; });
+}
 
-$("#q").addEventListener("input", render);
-$("#srcSel").addEventListener("change", render);
-$("#sortSel").addEventListener("change", render);
+function skeleton(){
+  $("#grid").innerHTML = Array.from({length: 6}, () =>
+    `<div class="card"><div class="card-body"><div class="sk" style="height:58px"></div><div class="sk" style="height:96px"></div><div class="sk" style="height:40px"></div></div></div>`).join("");
+}
+
+/* ---------- Data ---------- */
+function showNotice(text){ const n = $("#notice"); n.textContent = text; n.classList.toggle("show", !!text); }
+
+async function getJson(url){
+  const r = await fetch(url, {cache: "no-cache"});
+  if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
+  const d = await r.json();
+  if (!d || !Array.isArray(d.pools) || !d.grade_distribution) throw new Error(`${url}: unexpected data`);
+  return d;
+}
+
+let stampTimer = null;
+function updateStamp(t, stale){
+  $("#dot").className = "dot " + (stale ? "stale" : "live");
+  $("#stamp").innerHTML = `Updated ${isNaN(t) ? "at an unknown time" : ago(t)}<span class="src"> from GeckoTerminal</span>`;
+}
+
+async function load(){
+  let d, fromFallback = false;
+  try { d = await getJson(DATA_URL); }
+  catch (e) {
+    console.warn("Live data unavailable, using bundled copy:", e);
+    try { d = await getJson(FALLBACK_URL); fromFallback = true; }
+    catch (e2) {
+      console.error("Bundled data unavailable:", e2);
+      $("#stamp").textContent = "Data unavailable";
+      $("#grid").innerHTML = "";
+      showNotice("The pool data couldn't be loaded. Check your connection, then reload the page.");
+      return;
+    }
+  }
+  DATA = d;
+  const t = new Date(d.generated_at).getTime(), ageH = (Date.now() - t) / 36e5, stale = fromFallback || !(ageH < STALE_AFTER_H);
+  updateStamp(t, stale);
+  clearInterval(stampTimer); stampTimer = setInterval(() => updateStamp(t, fromFallback || (Date.now() - t) / 36e5 >= STALE_AFTER_H), 60000);
+  showNotice(stale
+    ? `These grades are from ${isNaN(t) ? "an unknown time" : ago(t)}${fromFallback ? ", because live data couldn't be reached" : ""}. Prices and grades may have changed since.`
+    : "");
+  render(true);
+}
+
+/* ---------- Events ---------- */
+document.addEventListener("click", e => {
+  const seg = e.target.closest(".seg[data-g]");
+  if (seg) { gradeFilter = gradeFilter === seg.dataset.g ? "ALL" : seg.dataset.g; render(); return; }
+  const src = e.target.closest("#srcSeg button");
+  if (src) {
+    srcFilter = src.dataset.src;
+    document.querySelectorAll("#srcSeg button").forEach(b => b.setAttribute("aria-pressed", b === src));
+    render(); return;
+  }
+  if (e.target.closest("#clear, #clear2")) { clearFilters(); return; }
+  const btn = e.target.closest("button[data-fx]");
+  if (btn) {
+    const open = document.getElementById(btn.dataset.fx).classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+  }
+});
+$("#q").addEventListener("input", () => render());
+$("#sortSel").addEventListener("change", () => render());
+
+// Hairline under the toolbar once it sticks
+new IntersectionObserver(([en]) => $("#toolbar").classList.toggle("stuck", !en.isIntersecting), {rootMargin: "-1px 0px 0px 0px"})
+  .observe($(".hero"));
+
+skeleton();
+load();
 </script>
 </body>
 </html>
